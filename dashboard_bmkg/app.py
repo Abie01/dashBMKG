@@ -53,7 +53,7 @@ PAGES = {
           "file": os.path.join(HAL, "p1_hotspot_kalimantan", "app_hotspot.py"), "data": DATA_HOTSPOT,
           "keep": ["f_preset", "f_rng", "f_prov", "f_kab", "f_kec", "f_split", "agg_h", "basemap", "era_var"]},
     "2": {"judul": "Forecast suhu Jawa", "title": "Dashboard Forecast Suhu Udara Pulau Jawa",
-          "sub": "Pemantauan t2m, anomali, dan performa model ML untuk 6 provinsi, ERA5 + Niño 3.4",
+          "sub": "Pemantauan t2m, anomali, dan performa model ML untuk 6 provinsi, berbasis ERA5",
           "nama": "Abie Septian Wibowo", "unit": "Statistika dan Sains Data · IPB",
           "file": os.path.join(HAL, "p2_suhu_jawa", "app_suhu_jawa.py"), "data": DATA_DASHBOARD,
           "keep": ["prov", "algo", "src", "rng", "map_metric"]},
