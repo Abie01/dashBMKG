@@ -5,7 +5,7 @@ Satu aplikasi Streamlit dengan empat halaman. Setiap halaman dikerjakan satu ora
 | Halaman | Isi | Pemilik | Kode | Data |
 |---|---|---|---|---|
 | 1 | Peramalan hotspot kebakaran Kalimantan (LightGBM, ERA5) | Rafif Danuja | `halaman/p1_hotspot_kalimantan/` | `data_hotspot/` |
-| 2 | Forecast suhu udara Pulau Jawa (ERA5 + Niño 3.4) | Abie Septian Wibowo | `halaman/p2_suhu_jawa/` | `data_dashboard/` |
+| 2 | Forecast suhu udara Pulau Jawa (ERA5) | Abie Septian Wibowo | `halaman/p2_suhu_jawa/` | `data_dashboard/` |
 | 3 | Proyeksi bulan kering (SPI) Banten, downscaling GCM | Gemala Aleida Fitri | `halaman/p3_spi_banten/` | `data_dashboard/` |
 | 4 | Kosong, menunggu isi | – | – | – |
 

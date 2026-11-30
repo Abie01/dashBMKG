@@ -93,7 +93,7 @@ div[data-baseweb="select"] *, [data-testid="stDateInput"] input {font-size:12px 
 .stButton button:hover, [data-testid="stPopover"] > button:hover {background:#dbe8f5 !important;}
 .stButton button p, [data-testid="stPopover"] button p {color:§BLUE !important; font-size:12px !important;}
 /* KPI */
-.kpis {display:grid; grid-template-columns:repeat(5,1fr) 1.15fr; gap:var(--gap); height:var(--kpi);}
+.kpis {display:grid; grid-template-columns:repeat(5,1fr); gap:var(--gap); height:var(--kpi);}
 .kpi {background:#fff;border:1px solid #dde4ec;border-top:3px solid #c5d3e2;border-radius:10px;padding:4px 11px;min-width:0;overflow:hidden;box-sizing:border-box;box-shadow:0 1px 2px rgba(11,42,74,.06);font-variant-numeric:tabular-nums;}
 .kpi.key {background:#f0f8f8;border-color:#bfe0e0;border-top-color:§TEAL;}
 .kpi.key.hot {background:#fff6ec;border-color:#f3d4b0;border-top-color:§ORANGE;}

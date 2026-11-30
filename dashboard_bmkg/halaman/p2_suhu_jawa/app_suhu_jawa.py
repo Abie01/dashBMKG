@@ -34,7 +34,6 @@ GLOSS = {
     "Anomali": "Selisih suhu terhadap normal bulanan (rata-rata 30 tahun). Positif = lebih hangat dari normal. Berbeda dari error model.",
     "Lag": "Nilai variabel pada beberapa bulan sebelum bulan input (lag 1 = 1 bulan sebelumnya).",
     "ERA5": "Reanalisis ERA5 (ECMWF): gabungan model cuaca dan pengamatan; bukan pengamatan stasiun langsung.",
-    "Nino": "Indeks Niño 3.4: anomali suhu laut di Pasifik tengah (HadISST1.1). Observasi = data terakhir tersedia; Skenario IRI = plume prakiraan IRI/CCSR (Gabungan) yang dipakai model untuk bulan ke depan. Basis klimatologi mengikuti sumber masing-masing, belum diselaraskan.",
     "Importance": "Kenaikan RMSE saat sebuah fitur diacak. Menunjukkan seberapa dipakai model, bukan hubungan sebab-akibat.",
 }
 
@@ -52,8 +51,6 @@ def friendly(f):
     m = re.match(r"^(.+)_lag(\d+)$", f)
     if m:
         v, k = m.group(1), int(m.group(2))
-        if v == "nino34":
-            return "Niño 3.4, bulan input" if k == 0 else f"Niño 3.4, {k} bln lalu"
         return f"{SHORT.get(v, v)}, {k} bln lalu"
     m = re.match(r"^(.+)_roll(\d+)_(mean|std)$", f)
     if m:
@@ -69,7 +66,6 @@ def friendly(f):
     return f
 
 
-NINO_ASUMSI = 1.90  # asumsi Niño 3.4 pada forecast (sesuai notebook)
 ALGO_NAME = {"XGB": "XGBoost", "HGB": "HistGradientBoosting"}
 PROV_LABEL = {"Jakarta": "DKI Jakarta"}
 MODELS = [("Pooled", "XGBoost"), ("Pooled", "HistGradientBoosting"), ("Per-provinsi", "XGBoost"),
@@ -78,7 +74,7 @@ ERA5_VARS = {"t2m": "suhu udara 2 m", "sp": "tekanan permukaan", "strd": "radias
              "slhf": "fluks panas laten permukaan", "swvl1": "kadar air tanah lapisan 1", "sshf": "fluks panas sensibel permukaan",
              "ssrd": "radiasi gelombang pendek turun di permukaan", "tcwv": "total uap air kolom", "tcc": "tutupan awan total",
              "tp": "curah hujan total", "msl": "tekanan muka laut", "u10": "angin zonal 10 m", "v10": "angin meridional 10 m",
-             "d2m": "suhu titik embun 2 m", "sst": "suhu permukaan laut", "nino34": "indeks Niño 3.4"}
+             "d2m": "suhu titik embun 2 m", "sst": "suhu permukaan laut"}
 DATA_DIR = globals().get("DATA_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data_dashboard")
 
 
@@ -107,9 +103,9 @@ def load(folder):
         return pd.read_csv(os.path.join(folder, name + ".csv"), encoding="utf-8-sig", parse_dates=list(dates))
 
     D = dict(obs=rd("t2m_bulanan", ["tanggal"]), fc=rd("forecast", ["tanggal_target"]), met=rd("metrik"),
-             imp=rd("importance"), nino=rd("nino34", ["tanggal"]))
+             imp=rd("importance"))
     D["imp"]["model"] = D["imp"]["model"].astype(str).str.replace(r"\s*tuned\s*", "", regex=True).str.strip()
-    for n, k in (("ringkasan_anomali", "ring"), ("normal_bulanan", "norm"), ("nino34_skenario", "nsk"), ("prediksi_uji", "pu")):
+    for n, k in (("ringkasan_anomali", "ring"), ("normal_bulanan", "norm"), ("prediksi_uji", "pu")):
         p = os.path.join(folder, n + ".csv")
         D[k] = pd.read_csv(p, encoding="utf-8-sig") if os.path.exists(p) else None
     gp = os.path.join(folder, "provinsi_jawa.geojson")
@@ -123,18 +119,7 @@ except FileNotFoundError as e:
     st.error(f"File data tidak ditemukan: {e}. Pastikan folder 'data_dashboard' ada di sebelah app.py.")
     st.stop()
 
-obs, fc_all, met, imp, nino = D["obs"], D["fc"], D["met"], D["imp"], D["nino"]
-# skenario Niño 3.4 untuk forecast (opsional: nino34_skenario.csv berisi tanggal, nino34, skenario)
-if D["nsk"] is not None and len(D["nsk"]):
-    _n = D["nsk"].copy()
-    _n["tanggal"] = pd.to_datetime(_n["tanggal"])
-    _n = _n.sort_values("tanggal")
-    _sk = str(_n["skenario"].iloc[0]) if "skenario" in _n.columns else "plume IRI"
-    NINO_TXT = f"IRI {fmt(_n['nino34'].iloc[0])} → {fmt(_n['nino34'].iloc[-1])}"
-    NINO_NOTE = f"skenario Niño 3.4 dari plume IRI/CCSR ({_sk}), bukan nilai tetap"
-else:
-    NINO_TXT = f"asumsi {fmt(NINO_ASUMSI)} (tetap)"
-    NINO_NOTE = f"asumsi Niño 3.4 = {fmt(NINO_ASUMSI)} (tetap)"
+obs, fc_all, met, imp = D["obs"], D["fc"], D["met"], D["imp"]
 PROVS = sorted(obs["provinsi"].unique())
 norm_period = str(D["norm"]["periode_normal"].iloc[0]).replace("-", "–") if D["norm"] is not None else "1995–2024"
 level = int(fc_all["level_interval_%"].iloc[0]) if "level_interval_%" in fc_all.columns else 95
@@ -170,7 +155,7 @@ def reset_all():
 
 
 def footer():
-    _full = (f"Eksperimental, bersyarat {NINO_NOTE}; bukan produk operasional BMKG. Anomali terhadap normal {norm_period}. Detail metode dan istilah ada di tombol Catatan.").replace(chr(34), chr(39))
+    _full = (f"Eksperimental, hanya memakai variabel ERA5 (tanpa indeks Niño 3.4); bukan produk operasional BMKG. Anomali terhadap normal {norm_period}. Detail metode dan istilah ada di tombol Catatan.").replace(chr(34), chr(39))
     st.markdown(
         f'<div class="foot"><div>Info data <span class="pill"><span class="dot"></span>Data terakhir: {mon_label(last_obs)} · Forecast s.d. {mon_label(fc_end)}</span></div>'
         f'<div><b>ERA5</b> · Normal {norm_period} · <span class="w">Eksperimental, bukan produk operasional BMKG</span> · <span class="tp" title="{_full}">Selengkapnya ⓘ</span></div></div>',
@@ -191,8 +176,8 @@ c5.button("Reset", on_click=reset_all, use_container_width=True)
 with c6.popover("ⓘ Catatan", use_container_width=True):
     st.markdown(
         f"""**Catatan metode dan batasan**
-- **Sumber dan periode.** ERA5 (reanalisis) dan indeks Niño 3.4, 6 provinsi di Pulau Jawa. ERA5 {mon_label(first_obs)} – {mon_label(last_obs)}; normal klimatologis {norm_period}; forecast {mon_label(fc_start)} – {mon_label(fc_end)}, 1 bulan ke depan (input bulan t, target t+1).
-- **Forecast.** Eksperimental dan bersyarat pada {NINO_NOTE}, dengan variabel pendukung klimatologis. Bukan prediksi ENSO sendiri dan bukan produk operasional BMKG.
+- **Sumber dan periode.** ERA5 (reanalisis), 6 provinsi di Pulau Jawa. ERA5 {mon_label(first_obs)} – {mon_label(last_obs)}; normal klimatologis {norm_period}; forecast {mon_label(fc_start)} – {mon_label(fc_end)}, 1 bulan ke depan (input bulan t, target t+1).
+- **Forecast.** Eksperimental, hanya memakai variabel ERA5 dan fitur musiman; indeks Niño 3.4 tidak dipakai sebagai prediktor. Bukan produk operasional BMKG.
 - **Interval {level}%.** Kuantil empiris dari 12 residual uji, lebarnya konstan, kemungkinan terlalu sempit. Pada "Semua Provinsi" interval adalah rata-rata batas antarprovinsi (aproksimasi).
 - **Anomali.** Suhu ERA5/prediksi dikurangi normal bulanan ({norm_period}). Berbeda dari error prediksi (prediksi − ERA5).
 - **Angka "rata-rata 6 provinsi".** Rata-rata tak berbobot 6 provinsi di Pulau Jawa, bukan seluruh Indonesia.
@@ -622,7 +607,6 @@ scope = "Jawa" if prov == "ALL" else pl(prov)
 f0, last, prev = f_nat.iloc[0], _ko.iloc[-1], _ko.iloc[-2]
 ml = met[(met["provinsi"] == "Semua provinsi") & (met["pendekatan"] != "Baseline")].sort_values("RMSE")
 best, second = ml.iloc[0], ml.iloc[1]
-nn = nino.sort_values("tanggal").iloc[-1]
 sg = lambda v: "pos" if v >= 0 else "neg"
 chip = lambda v: f'<span class="chip {sg(v)}">{"Positif" if v >= 0 else "Negatif"}</span>'
 # bulan acuan KPI forecast = bulan berjalan (atau isi manual, mis. "2026-11"), dibatasi pada horizon forecast
@@ -634,12 +618,6 @@ fr = fr.iloc[0] if len(fr) else f0
 h_ref = (ref.year - pd.Timestamp(last["tanggal"]).year) * 12 + ref.month - pd.Timestamp(last["tanggal"]).month   # jarak (bulan) dari data terakhir
 pk = f_nat.loc[f_nat["a"].idxmax()]
 I = lambda k: f' <span class="tp" title="{GLOSS[k]}">ⓘ</span>'
-if D["nsk"] is not None and len(D["nsk"]):
-    _r = D["nsk"].assign(tanggal=pd.to_datetime(D["nsk"]["tanggal"]))
-    _r = _r[_r["tanggal"] == ref]
-    nino_ref = float(_r["nino34"].iloc[0]) if len(_r) else None
-else:
-    nino_ref = NINO_ASUMSI
 cards = [
     ("", f"ERA5 terakhir · {mon_label(last['tanggal'])}" + I("ERA5"), f'{fmt(last["t2m"])} <small>°C</small>',
      f'Anomali <b class="{sg(last["anomali"])}">{fmt(last["anomali"], 2, True)} °C</b> vs normal {norm_period}'),
@@ -652,12 +630,6 @@ cards = [
     ("", "Model terbaik (RMSE)" + I("RMSE"), f'{fmt(best["RMSE"], 3)} <small>°C</small>',
      f'{best["pendekatan"]} · {str(best["model"]).replace("HistGradientBoosting", "HGB")} · unggul {fmt(second["RMSE"] - best["RMSE"], 3)} °C dari #2'),
 ]
-if nino_ref is not None and D["nsk"] is not None:
-    cards.append(("", f"Niño 3.4 · {mon_label(ref)}" + I("Nino"), f'{fmt(nino_ref)} <small>°C</small><span class="chip sk">Skenario IRI</span>',
-                  f'<span class="chip obs">Observasi</span>{mon_label(nn["tanggal"])}: {fmt(nn["nino34"])} °C · {nn["fase"]}'))
-else:
-    cards.append(("", "Niño 3.4 terakhir dan fase" + I("Nino"), f'{fmt(nn["nino34"])} <small>°C · {nn["fase"]}</small>',
-                  f'<span class="chip obs">Observasi</span>{mon_label(nn["tanggal"])} · forecast: {NINO_TXT}'))
 st.markdown('<div class="kpis">' + "".join(f'<div class="kpi {c}"><div class="l">{l}</div><div class="v">{v}</div><div class="s" title="{re.sub("<[^>]+>", "", s_)}">{s_}</div></div>' for c, l, v, s_ in cards) + "</div>",
             unsafe_allow_html=True)
 

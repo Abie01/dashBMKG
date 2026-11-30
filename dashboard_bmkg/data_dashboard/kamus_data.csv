@@ -13,4 +13,3 @@ prediksi_uji,pendekatan,"Pooled, Per-provinsi, atau Baseline (Persistence, Seaso
 metrik,RMSE / MAE / MAPE_%,Dihitung pada 12 bulan uji (input Agu 2025–Jul 2026)
 importance,importance,Permutation importance pada data train (kenaikan RMSE saat fitur diacak); bukan bukti sebab-akibat
 forecast,level_interval_%,Level interval prediksi
-nino34,fase,"El Niño bila ≥ 0,5; La Niña bila ≤ −0,5; selain itu Netral (konvensi ambang sederhana)"
