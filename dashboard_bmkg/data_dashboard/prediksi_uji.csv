@@ -143,291 +143,291 @@ Baseline,Seasonal naive,Yogyakarta,2026-04-01,2026-05-01,25.682,25.377,-0.305,0.
 Baseline,Seasonal naive,Yogyakarta,2026-05-01,2026-06-01,25.448,25.264,-0.184,0.184,24.744,0.704,0.52
 Baseline,Seasonal naive,Yogyakarta,2026-06-01,2026-07-01,24.36,24.375,0.015,0.015,24.083,0.277,0.292
 Baseline,Seasonal naive,Yogyakarta,2026-07-01,2026-08-01,24.627,25.001,0.374,0.374,23.958,0.669,1.043
-Per-provinsi,HistGradientBoosting,Banten,2025-08-01,2025-09-01,25.801,25.696,-0.105,0.105,25.697,0.104,-0.001
-Per-provinsi,HistGradientBoosting,Banten,2025-09-01,2025-10-01,25.955,25.799,-0.156,0.156,25.835,0.12,-0.036
-Per-provinsi,HistGradientBoosting,Banten,2025-10-01,2025-11-01,25.38,25.685,0.306,0.306,25.519,-0.139,0.166
-Per-provinsi,HistGradientBoosting,Banten,2025-11-01,2025-12-01,25.454,25.349,-0.105,0.105,25.093,0.361,0.257
-Per-provinsi,HistGradientBoosting,Banten,2025-12-01,2026-01-01,24.943,25.336,0.393,0.393,25.029,-0.086,0.307
-Per-provinsi,HistGradientBoosting,Banten,2026-01-01,2026-02-01,25.347,25.376,0.028,0.028,25.14,0.207,0.235
-Per-provinsi,HistGradientBoosting,Banten,2026-02-01,2026-03-01,25.681,25.579,-0.101,0.101,25.413,0.268,0.166
-Per-provinsi,HistGradientBoosting,Banten,2026-03-01,2026-04-01,26.092,25.639,-0.453,0.453,25.621,0.471,0.018
-Per-provinsi,HistGradientBoosting,Banten,2026-04-01,2026-05-01,26.252,25.875,-0.377,0.377,25.797,0.455,0.078
-Per-provinsi,HistGradientBoosting,Banten,2026-05-01,2026-06-01,26.323,25.725,-0.598,0.598,25.523,0.8,0.202
-Per-provinsi,HistGradientBoosting,Banten,2026-06-01,2026-07-01,26.278,25.496,-0.782,0.782,25.216,1.063,0.28
-Per-provinsi,HistGradientBoosting,Banten,2026-07-01,2026-08-01,26.73,25.741,-0.989,0.989,25.362,1.368,0.379
-Per-provinsi,HistGradientBoosting,Jakarta,2025-08-01,2025-09-01,26.932,27.269,0.337,0.337,27.158,-0.226,0.111
-Per-provinsi,HistGradientBoosting,Jakarta,2025-09-01,2025-10-01,26.932,26.964,0.032,0.032,27.123,-0.191,-0.159
-Per-provinsi,HistGradientBoosting,Jakarta,2025-10-01,2025-11-01,26.555,26.87,0.315,0.315,26.482,0.072,0.388
-Per-provinsi,HistGradientBoosting,Jakarta,2025-11-01,2025-12-01,26.418,26.462,0.044,0.044,25.973,0.445,0.49
-Per-provinsi,HistGradientBoosting,Jakarta,2025-12-01,2026-01-01,25.445,26.077,0.632,0.632,25.676,-0.231,0.401
-Per-provinsi,HistGradientBoosting,Jakarta,2026-01-01,2026-02-01,25.902,26.137,0.236,0.236,25.688,0.213,0.449
-Per-provinsi,HistGradientBoosting,Jakarta,2026-02-01,2026-03-01,26.281,26.692,0.411,0.411,26.04,0.241,0.652
-Per-provinsi,HistGradientBoosting,Jakarta,2026-03-01,2026-04-01,26.85,26.676,-0.173,0.173,26.262,0.588,0.415
-Per-provinsi,HistGradientBoosting,Jakarta,2026-04-01,2026-05-01,26.925,26.824,-0.101,0.101,26.419,0.506,0.405
-Per-provinsi,HistGradientBoosting,Jakarta,2026-05-01,2026-06-01,27.288,26.904,-0.383,0.383,26.278,1.009,0.626
-Per-provinsi,HistGradientBoosting,Jakarta,2026-06-01,2026-07-01,27.635,26.879,-0.757,0.757,26.243,1.392,0.636
-Per-provinsi,HistGradientBoosting,Jakarta,2026-07-01,2026-08-01,27.843,27.447,-0.396,0.396,26.681,1.162,0.766
-Per-provinsi,HistGradientBoosting,Jawa Barat,2025-08-01,2025-09-01,24.19,24.203,0.014,0.014,24.136,0.054,0.068
-Per-provinsi,HistGradientBoosting,Jawa Barat,2025-09-01,2025-10-01,24.398,24.108,-0.29,0.29,24.316,0.082,-0.208
-Per-provinsi,HistGradientBoosting,Jawa Barat,2025-10-01,2025-11-01,23.885,23.993,0.108,0.108,23.953,-0.068,0.04
-Per-provinsi,HistGradientBoosting,Jawa Barat,2025-11-01,2025-12-01,24.023,23.955,-0.068,0.068,23.61,0.413,0.345
-Per-provinsi,HistGradientBoosting,Jawa Barat,2025-12-01,2026-01-01,23.31,23.751,0.441,0.441,23.433,-0.123,0.318
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-01-01,2026-02-01,23.532,23.746,0.214,0.214,23.462,0.07,0.284
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-02-01,2026-03-01,23.895,24.084,0.189,0.189,23.727,0.168,0.357
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-03-01,2026-04-01,24.338,24.143,-0.195,0.195,23.951,0.387,0.192
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-04-01,2026-05-01,24.468,24.193,-0.275,0.275,24.052,0.416,0.141
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-05-01,2026-06-01,24.299,23.962,-0.337,0.337,23.742,0.557,0.22
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-06-01,2026-07-01,23.955,23.589,-0.366,0.366,23.454,0.501,0.135
-Per-provinsi,HistGradientBoosting,Jawa Barat,2026-07-01,2026-08-01,24.7,24.047,-0.652,0.652,23.67,1.03,0.377
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.163,0.073,0.073,25.173,-0.084,-0.01
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.179,-0.244,0.244,25.433,-0.01,-0.254
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.958,0.271,0.271,24.988,-0.301,-0.03
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.635,-0.217,0.217,24.499,0.353,0.136
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.505,0.221,0.221,24.324,-0.041,0.181
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.56,0.208,0.208,24.362,-0.01,0.198
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.719,0.026,0.026,24.607,0.085,0.111
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-03-01,2026-04-01,25.262,24.926,-0.336,0.336,24.823,0.439,0.102
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.992,-0.376,0.376,24.92,0.449,0.072
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.835,-0.468,0.468,24.646,0.657,0.189
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.632,-0.09,0.09,24.363,0.358,0.268
-Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-07-01,2026-08-01,25.388,25.031,-0.357,0.357,24.55,0.838,0.481
-Per-provinsi,HistGradientBoosting,Jawa Timur,2025-08-01,2025-09-01,25.332,25.241,-0.091,0.091,24.992,0.34,0.249
-Per-provinsi,HistGradientBoosting,Jawa Timur,2025-09-01,2025-10-01,25.769,25.376,-0.394,0.394,25.601,0.169,-0.225
-Per-provinsi,HistGradientBoosting,Jawa Timur,2025-10-01,2025-11-01,24.953,25.009,0.056,0.056,25.387,-0.434,-0.378
-Per-provinsi,HistGradientBoosting,Jawa Timur,2025-11-01,2025-12-01,25.175,24.772,-0.403,0.403,24.773,0.401,-0.001
-Per-provinsi,HistGradientBoosting,Jawa Timur,2025-12-01,2026-01-01,24.489,24.718,0.229,0.229,24.533,-0.044,0.185
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-01-01,2026-02-01,24.493,24.814,0.321,0.321,24.521,-0.029,0.292
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-02-01,2026-03-01,24.811,24.992,0.182,0.182,24.746,0.064,0.246
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-03-01,2026-04-01,25.286,25.132,-0.154,0.154,24.912,0.374,0.22
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-04-01,2026-05-01,25.26,25.123,-0.137,0.137,24.918,0.342,0.205
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-05-01,2026-06-01,24.866,24.862,-0.004,0.004,24.533,0.333,0.328
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-06-01,2026-07-01,24.208,24.442,0.234,0.234,24.124,0.085,0.318
-Per-provinsi,HistGradientBoosting,Jawa Timur,2026-07-01,2026-08-01,24.806,24.565,-0.241,0.241,24.252,0.554,0.313
-Per-provinsi,HistGradientBoosting,Yogyakarta,2025-08-01,2025-09-01,25.25,25.159,-0.09,0.09,24.471,0.778,0.688
-Per-provinsi,HistGradientBoosting,Yogyakarta,2025-09-01,2025-10-01,25.401,25.41,0.009,0.009,25.065,0.337,0.346
-Per-provinsi,HistGradientBoosting,Yogyakarta,2025-10-01,2025-11-01,24.865,25.344,0.48,0.48,25.071,-0.207,0.273
-Per-provinsi,HistGradientBoosting,Yogyakarta,2025-11-01,2025-12-01,25.323,25.302,-0.022,0.022,24.75,0.574,0.552
-Per-provinsi,HistGradientBoosting,Yogyakarta,2025-12-01,2026-01-01,24.927,25.181,0.254,0.254,24.719,0.208,0.462
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-01-01,2026-02-01,24.908,25.286,0.378,0.378,24.808,0.1,0.478
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-02-01,2026-03-01,25.133,25.339,0.206,0.206,24.988,0.144,0.35
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-03-01,2026-04-01,25.703,25.338,-0.364,0.364,25.203,0.499,0.135
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-04-01,2026-05-01,25.682,25.412,-0.27,0.27,25.2,0.482,0.212
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-05-01,2026-06-01,25.448,25.312,-0.136,0.136,24.744,0.704,0.568
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-06-01,2026-07-01,24.36,24.598,0.239,0.239,24.083,0.277,0.515
-Per-provinsi,HistGradientBoosting,Yogyakarta,2026-07-01,2026-08-01,24.627,24.172,-0.456,0.456,23.958,0.669,0.213
-Per-provinsi,XGBoost,Banten,2025-08-01,2025-09-01,25.801,25.762,-0.039,0.039,25.697,0.104,0.065
-Per-provinsi,XGBoost,Banten,2025-09-01,2025-10-01,25.955,25.876,-0.078,0.078,25.835,0.12,0.041
-Per-provinsi,XGBoost,Banten,2025-10-01,2025-11-01,25.38,25.763,0.383,0.383,25.519,-0.139,0.244
-Per-provinsi,XGBoost,Banten,2025-11-01,2025-12-01,25.454,25.263,-0.192,0.192,25.093,0.361,0.17
-Per-provinsi,XGBoost,Banten,2025-12-01,2026-01-01,24.943,25.313,0.37,0.37,25.029,-0.086,0.283
-Per-provinsi,XGBoost,Banten,2026-01-01,2026-02-01,25.347,25.464,0.117,0.117,25.14,0.207,0.324
-Per-provinsi,XGBoost,Banten,2026-02-01,2026-03-01,25.681,25.718,0.038,0.038,25.413,0.268,0.305
-Per-provinsi,XGBoost,Banten,2026-03-01,2026-04-01,26.092,25.71,-0.382,0.382,25.621,0.471,0.089
-Per-provinsi,XGBoost,Banten,2026-04-01,2026-05-01,26.252,25.875,-0.377,0.377,25.797,0.455,0.078
-Per-provinsi,XGBoost,Banten,2026-05-01,2026-06-01,26.323,25.769,-0.554,0.554,25.523,0.8,0.246
-Per-provinsi,XGBoost,Banten,2026-06-01,2026-07-01,26.278,25.57,-0.708,0.708,25.216,1.063,0.354
-Per-provinsi,XGBoost,Banten,2026-07-01,2026-08-01,26.73,25.809,-0.921,0.921,25.362,1.368,0.447
-Per-provinsi,XGBoost,Jakarta,2025-08-01,2025-09-01,26.932,27.198,0.266,0.266,27.158,-0.226,0.04
-Per-provinsi,XGBoost,Jakarta,2025-09-01,2025-10-01,26.932,27.183,0.251,0.251,27.123,-0.191,0.06
-Per-provinsi,XGBoost,Jakarta,2025-10-01,2025-11-01,26.555,27.145,0.59,0.59,26.482,0.072,0.662
-Per-provinsi,XGBoost,Jakarta,2025-11-01,2025-12-01,26.418,26.631,0.213,0.213,25.973,0.445,0.659
-Per-provinsi,XGBoost,Jakarta,2025-12-01,2026-01-01,25.445,26.276,0.831,0.831,25.676,-0.231,0.6
-Per-provinsi,XGBoost,Jakarta,2026-01-01,2026-02-01,25.902,26.227,0.325,0.325,25.688,0.213,0.538
-Per-provinsi,XGBoost,Jakarta,2026-02-01,2026-03-01,26.281,26.58,0.3,0.3,26.04,0.241,0.541
-Per-provinsi,XGBoost,Jakarta,2026-03-01,2026-04-01,26.85,26.587,-0.263,0.263,26.262,0.588,0.325
-Per-provinsi,XGBoost,Jakarta,2026-04-01,2026-05-01,26.925,26.893,-0.032,0.032,26.419,0.506,0.474
-Per-provinsi,XGBoost,Jakarta,2026-05-01,2026-06-01,27.288,26.898,-0.389,0.389,26.278,1.009,0.62
-Per-provinsi,XGBoost,Jakarta,2026-06-01,2026-07-01,27.635,26.91,-0.725,0.725,26.243,1.392,0.667
-Per-provinsi,XGBoost,Jakarta,2026-07-01,2026-08-01,27.843,27.723,-0.12,0.12,26.681,1.162,1.042
-Per-provinsi,XGBoost,Jawa Barat,2025-08-01,2025-09-01,24.19,24.125,-0.065,0.065,24.136,0.054,-0.011
-Per-provinsi,XGBoost,Jawa Barat,2025-09-01,2025-10-01,24.398,24.043,-0.355,0.355,24.316,0.082,-0.273
-Per-provinsi,XGBoost,Jawa Barat,2025-10-01,2025-11-01,23.885,24.061,0.176,0.176,23.953,-0.068,0.108
-Per-provinsi,XGBoost,Jawa Barat,2025-11-01,2025-12-01,24.023,23.891,-0.132,0.132,23.61,0.413,0.28
-Per-provinsi,XGBoost,Jawa Barat,2025-12-01,2026-01-01,23.31,23.622,0.311,0.311,23.433,-0.123,0.188
-Per-provinsi,XGBoost,Jawa Barat,2026-01-01,2026-02-01,23.532,23.79,0.258,0.258,23.462,0.07,0.328
-Per-provinsi,XGBoost,Jawa Barat,2026-02-01,2026-03-01,23.895,24.024,0.129,0.129,23.727,0.168,0.297
-Per-provinsi,XGBoost,Jawa Barat,2026-03-01,2026-04-01,24.338,24.178,-0.16,0.16,23.951,0.387,0.227
-Per-provinsi,XGBoost,Jawa Barat,2026-04-01,2026-05-01,24.468,24.14,-0.328,0.328,24.052,0.416,0.088
-Per-provinsi,XGBoost,Jawa Barat,2026-05-01,2026-06-01,24.299,23.988,-0.311,0.311,23.742,0.557,0.246
-Per-provinsi,XGBoost,Jawa Barat,2026-06-01,2026-07-01,23.955,23.693,-0.261,0.261,23.454,0.501,0.239
-Per-provinsi,XGBoost,Jawa Barat,2026-07-01,2026-08-01,24.7,24.066,-0.633,0.633,23.67,1.03,0.396
-Per-provinsi,XGBoost,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.19,0.1,0.1,25.173,-0.084,0.017
-Per-provinsi,XGBoost,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.159,-0.264,0.264,25.433,-0.01,-0.274
-Per-provinsi,XGBoost,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.906,0.219,0.219,24.988,-0.301,-0.082
-Per-provinsi,XGBoost,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.612,-0.24,0.24,24.499,0.353,0.113
-Per-provinsi,XGBoost,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.391,0.107,0.107,24.324,-0.041,0.067
-Per-provinsi,XGBoost,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.495,0.142,0.142,24.362,-0.01,0.132
-Per-provinsi,XGBoost,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.755,0.063,0.063,24.607,0.085,0.148
-Per-provinsi,XGBoost,Jawa Tengah,2026-03-01,2026-04-01,25.262,24.923,-0.339,0.339,24.823,0.439,0.1
-Per-provinsi,XGBoost,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.844,-0.525,0.525,24.92,0.449,-0.076
-Per-provinsi,XGBoost,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.852,-0.452,0.452,24.646,0.657,0.205
-Per-provinsi,XGBoost,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.564,-0.158,0.158,24.363,0.358,0.2
-Per-provinsi,XGBoost,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.802,-0.585,0.585,24.55,0.838,0.253
-Per-provinsi,XGBoost,Jawa Timur,2025-08-01,2025-09-01,25.332,25.312,-0.019,0.019,24.992,0.34,0.32
-Per-provinsi,XGBoost,Jawa Timur,2025-09-01,2025-10-01,25.769,25.358,-0.412,0.412,25.601,0.169,-0.243
-Per-provinsi,XGBoost,Jawa Timur,2025-10-01,2025-11-01,24.953,25.029,0.076,0.076,25.387,-0.434,-0.358
-Per-provinsi,XGBoost,Jawa Timur,2025-11-01,2025-12-01,25.175,24.77,-0.404,0.404,24.773,0.401,-0.003
-Per-provinsi,XGBoost,Jawa Timur,2025-12-01,2026-01-01,24.489,24.676,0.187,0.187,24.533,-0.044,0.144
-Per-provinsi,XGBoost,Jawa Timur,2026-01-01,2026-02-01,24.493,24.729,0.237,0.237,24.521,-0.029,0.208
-Per-provinsi,XGBoost,Jawa Timur,2026-02-01,2026-03-01,24.811,24.958,0.147,0.147,24.746,0.064,0.211
-Per-provinsi,XGBoost,Jawa Timur,2026-03-01,2026-04-01,25.286,24.961,-0.325,0.325,24.912,0.374,0.049
-Per-provinsi,XGBoost,Jawa Timur,2026-04-01,2026-05-01,25.26,24.985,-0.275,0.275,24.918,0.342,0.067
-Per-provinsi,XGBoost,Jawa Timur,2026-05-01,2026-06-01,24.866,24.921,0.055,0.055,24.533,0.333,0.387
-Per-provinsi,XGBoost,Jawa Timur,2026-06-01,2026-07-01,24.208,24.364,0.155,0.155,24.124,0.085,0.24
-Per-provinsi,XGBoost,Jawa Timur,2026-07-01,2026-08-01,24.806,24.395,-0.411,0.411,24.252,0.554,0.143
-Per-provinsi,XGBoost,Yogyakarta,2025-08-01,2025-09-01,25.25,25.216,-0.034,0.034,24.471,0.778,0.744
-Per-provinsi,XGBoost,Yogyakarta,2025-09-01,2025-10-01,25.401,25.319,-0.083,0.083,25.065,0.337,0.254
-Per-provinsi,XGBoost,Yogyakarta,2025-10-01,2025-11-01,24.865,25.275,0.411,0.411,25.071,-0.207,0.204
-Per-provinsi,XGBoost,Yogyakarta,2025-11-01,2025-12-01,25.323,25.171,-0.153,0.153,24.75,0.574,0.421
-Per-provinsi,XGBoost,Yogyakarta,2025-12-01,2026-01-01,24.927,25.081,0.154,0.154,24.719,0.208,0.363
-Per-provinsi,XGBoost,Yogyakarta,2026-01-01,2026-02-01,24.908,25.182,0.274,0.274,24.808,0.1,0.374
-Per-provinsi,XGBoost,Yogyakarta,2026-02-01,2026-03-01,25.133,25.219,0.086,0.086,24.988,0.144,0.231
-Per-provinsi,XGBoost,Yogyakarta,2026-03-01,2026-04-01,25.703,25.264,-0.438,0.438,25.203,0.499,0.061
-Per-provinsi,XGBoost,Yogyakarta,2026-04-01,2026-05-01,25.682,25.306,-0.376,0.376,25.2,0.482,0.106
-Per-provinsi,XGBoost,Yogyakarta,2026-05-01,2026-06-01,25.448,25.138,-0.31,0.31,24.744,0.704,0.394
-Per-provinsi,XGBoost,Yogyakarta,2026-06-01,2026-07-01,24.36,24.684,0.324,0.324,24.083,0.277,0.601
-Per-provinsi,XGBoost,Yogyakarta,2026-07-01,2026-08-01,24.627,24.112,-0.515,0.515,23.958,0.669,0.154
-Pooled,HistGradientBoosting,Banten,2025-08-01,2025-09-01,25.801,25.821,0.02,0.02,25.697,0.104,0.124
-Pooled,HistGradientBoosting,Banten,2025-09-01,2025-10-01,25.955,25.888,-0.067,0.067,25.835,0.12,0.053
-Pooled,HistGradientBoosting,Banten,2025-10-01,2025-11-01,25.38,25.768,0.388,0.388,25.519,-0.139,0.249
-Pooled,HistGradientBoosting,Banten,2025-11-01,2025-12-01,25.454,25.334,-0.12,0.12,25.093,0.361,0.242
-Pooled,HistGradientBoosting,Banten,2025-12-01,2026-01-01,24.943,25.216,0.273,0.273,25.029,-0.086,0.187
-Pooled,HistGradientBoosting,Banten,2026-01-01,2026-02-01,25.347,25.222,-0.125,0.125,25.14,0.207,0.082
-Pooled,HistGradientBoosting,Banten,2026-02-01,2026-03-01,25.681,25.496,-0.184,0.184,25.413,0.268,0.083
-Pooled,HistGradientBoosting,Banten,2026-03-01,2026-04-01,26.092,25.647,-0.446,0.446,25.621,0.471,0.026
-Pooled,HistGradientBoosting,Banten,2026-04-01,2026-05-01,26.252,25.963,-0.289,0.289,25.797,0.455,0.166
-Pooled,HistGradientBoosting,Banten,2026-05-01,2026-06-01,26.323,25.854,-0.469,0.469,25.523,0.8,0.331
-Pooled,HistGradientBoosting,Banten,2026-06-01,2026-07-01,26.278,25.629,-0.649,0.649,25.216,1.063,0.413
-Pooled,HistGradientBoosting,Banten,2026-07-01,2026-08-01,26.73,25.942,-0.789,0.789,25.362,1.368,0.579
-Pooled,HistGradientBoosting,Jakarta,2025-08-01,2025-09-01,26.932,27.138,0.206,0.206,27.158,-0.226,-0.02
-Pooled,HistGradientBoosting,Jakarta,2025-09-01,2025-10-01,26.932,26.67,-0.262,0.262,27.123,-0.191,-0.453
-Pooled,HistGradientBoosting,Jakarta,2025-10-01,2025-11-01,26.555,26.629,0.074,0.074,26.482,0.072,0.147
-Pooled,HistGradientBoosting,Jakarta,2025-11-01,2025-12-01,26.418,26.143,-0.276,0.276,25.973,0.445,0.17
-Pooled,HistGradientBoosting,Jakarta,2025-12-01,2026-01-01,25.445,26.112,0.667,0.667,25.676,-0.231,0.436
-Pooled,HistGradientBoosting,Jakarta,2026-01-01,2026-02-01,25.902,26.085,0.184,0.184,25.688,0.213,0.397
-Pooled,HistGradientBoosting,Jakarta,2026-02-01,2026-03-01,26.281,26.219,-0.062,0.062,26.04,0.241,0.179
-Pooled,HistGradientBoosting,Jakarta,2026-03-01,2026-04-01,26.85,26.458,-0.391,0.391,26.262,0.588,0.197
-Pooled,HistGradientBoosting,Jakarta,2026-04-01,2026-05-01,26.925,26.569,-0.356,0.356,26.419,0.506,0.15
-Pooled,HistGradientBoosting,Jakarta,2026-05-01,2026-06-01,27.288,26.679,-0.609,0.609,26.278,1.009,0.401
-Pooled,HistGradientBoosting,Jakarta,2026-06-01,2026-07-01,27.635,26.745,-0.891,0.891,26.243,1.392,0.502
-Pooled,HistGradientBoosting,Jakarta,2026-07-01,2026-08-01,27.843,27.163,-0.68,0.68,26.681,1.162,0.481
-Pooled,HistGradientBoosting,Jawa Barat,2025-08-01,2025-09-01,24.19,24.109,-0.08,0.08,24.136,0.054,-0.026
-Pooled,HistGradientBoosting,Jawa Barat,2025-09-01,2025-10-01,24.398,24.316,-0.082,0.082,24.316,0.082,-0.0
-Pooled,HistGradientBoosting,Jawa Barat,2025-10-01,2025-11-01,23.885,24.096,0.212,0.212,23.953,-0.068,0.143
-Pooled,HistGradientBoosting,Jawa Barat,2025-11-01,2025-12-01,24.023,23.964,-0.059,0.059,23.61,0.413,0.354
-Pooled,HistGradientBoosting,Jawa Barat,2025-12-01,2026-01-01,23.31,23.639,0.329,0.329,23.433,-0.123,0.206
-Pooled,HistGradientBoosting,Jawa Barat,2026-01-01,2026-02-01,23.532,23.667,0.135,0.135,23.462,0.07,0.205
-Pooled,HistGradientBoosting,Jawa Barat,2026-02-01,2026-03-01,23.895,23.857,-0.038,0.038,23.727,0.168,0.13
-Pooled,HistGradientBoosting,Jawa Barat,2026-03-01,2026-04-01,24.338,23.943,-0.395,0.395,23.951,0.387,-0.008
-Pooled,HistGradientBoosting,Jawa Barat,2026-04-01,2026-05-01,24.468,24.198,-0.27,0.27,24.052,0.416,0.146
-Pooled,HistGradientBoosting,Jawa Barat,2026-05-01,2026-06-01,24.299,24.109,-0.19,0.19,23.742,0.557,0.367
-Pooled,HistGradientBoosting,Jawa Barat,2026-06-01,2026-07-01,23.955,23.773,-0.182,0.182,23.454,0.501,0.319
-Pooled,HistGradientBoosting,Jawa Barat,2026-07-01,2026-08-01,24.7,24.012,-0.688,0.688,23.67,1.03,0.341
-Pooled,HistGradientBoosting,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.266,0.177,0.177,25.173,-0.084,0.094
-Pooled,HistGradientBoosting,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.208,-0.215,0.215,25.433,-0.01,-0.226
-Pooled,HistGradientBoosting,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.992,0.305,0.305,24.988,-0.301,0.004
-Pooled,HistGradientBoosting,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.712,-0.14,0.14,24.499,0.353,0.213
-Pooled,HistGradientBoosting,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.498,0.214,0.214,24.324,-0.041,0.174
-Pooled,HistGradientBoosting,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.588,0.235,0.235,24.362,-0.01,0.225
-Pooled,HistGradientBoosting,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.686,-0.007,0.007,24.607,0.085,0.078
-Pooled,HistGradientBoosting,Jawa Tengah,2026-03-01,2026-04-01,25.262,24.901,-0.361,0.361,24.823,0.439,0.078
-Pooled,HistGradientBoosting,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.965,-0.404,0.404,24.92,0.449,0.045
-Pooled,HistGradientBoosting,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.952,-0.351,0.351,24.646,0.657,0.306
-Pooled,HistGradientBoosting,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.566,-0.156,0.156,24.363,0.358,0.202
-Pooled,HistGradientBoosting,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.53,-0.858,0.858,24.55,0.838,-0.02
-Pooled,HistGradientBoosting,Jawa Timur,2025-08-01,2025-09-01,25.332,25.323,-0.009,0.009,24.992,0.34,0.331
-Pooled,HistGradientBoosting,Jawa Timur,2025-09-01,2025-10-01,25.769,25.398,-0.371,0.371,25.601,0.169,-0.202
-Pooled,HistGradientBoosting,Jawa Timur,2025-10-01,2025-11-01,24.953,25.132,0.179,0.179,25.387,-0.434,-0.255
-Pooled,HistGradientBoosting,Jawa Timur,2025-11-01,2025-12-01,25.175,24.694,-0.48,0.48,24.773,0.401,-0.079
-Pooled,HistGradientBoosting,Jawa Timur,2025-12-01,2026-01-01,24.489,24.656,0.167,0.167,24.533,-0.044,0.123
-Pooled,HistGradientBoosting,Jawa Timur,2026-01-01,2026-02-01,24.493,24.62,0.127,0.127,24.521,-0.029,0.098
-Pooled,HistGradientBoosting,Jawa Timur,2026-02-01,2026-03-01,24.811,24.886,0.076,0.076,24.746,0.064,0.14
-Pooled,HistGradientBoosting,Jawa Timur,2026-03-01,2026-04-01,25.286,24.887,-0.4,0.4,24.912,0.374,-0.026
-Pooled,HistGradientBoosting,Jawa Timur,2026-04-01,2026-05-01,25.26,25.03,-0.23,0.23,24.918,0.342,0.112
-Pooled,HistGradientBoosting,Jawa Timur,2026-05-01,2026-06-01,24.866,24.903,0.037,0.037,24.533,0.333,0.37
-Pooled,HistGradientBoosting,Jawa Timur,2026-06-01,2026-07-01,24.208,24.398,0.189,0.189,24.124,0.085,0.274
-Pooled,HistGradientBoosting,Jawa Timur,2026-07-01,2026-08-01,24.806,24.228,-0.578,0.578,24.252,0.554,-0.024
-Pooled,HistGradientBoosting,Yogyakarta,2025-08-01,2025-09-01,25.25,25.22,-0.03,0.03,24.471,0.778,0.748
-Pooled,HistGradientBoosting,Yogyakarta,2025-09-01,2025-10-01,25.401,25.573,0.171,0.171,25.065,0.337,0.508
-Pooled,HistGradientBoosting,Yogyakarta,2025-10-01,2025-11-01,24.865,25.318,0.453,0.453,25.071,-0.207,0.246
-Pooled,HistGradientBoosting,Yogyakarta,2025-11-01,2025-12-01,25.323,25.104,-0.219,0.219,24.75,0.574,0.354
-Pooled,HistGradientBoosting,Yogyakarta,2025-12-01,2026-01-01,24.927,25.044,0.117,0.117,24.719,0.208,0.325
-Pooled,HistGradientBoosting,Yogyakarta,2026-01-01,2026-02-01,24.908,24.953,0.045,0.045,24.808,0.1,0.145
-Pooled,HistGradientBoosting,Yogyakarta,2026-02-01,2026-03-01,25.133,25.074,-0.059,0.059,24.988,0.144,0.085
-Pooled,HistGradientBoosting,Yogyakarta,2026-03-01,2026-04-01,25.703,25.148,-0.555,0.555,25.203,0.499,-0.056
-Pooled,HistGradientBoosting,Yogyakarta,2026-04-01,2026-05-01,25.682,25.278,-0.404,0.404,25.2,0.482,0.079
-Pooled,HistGradientBoosting,Yogyakarta,2026-05-01,2026-06-01,25.448,25.219,-0.229,0.229,24.744,0.704,0.474
-Pooled,HistGradientBoosting,Yogyakarta,2026-06-01,2026-07-01,24.36,24.649,0.289,0.289,24.083,0.277,0.566
-Pooled,HistGradientBoosting,Yogyakarta,2026-07-01,2026-08-01,24.627,24.493,-0.134,0.134,23.958,0.669,0.535
-Pooled,XGBoost,Banten,2025-08-01,2025-09-01,25.801,25.931,0.13,0.13,25.697,0.104,0.234
-Pooled,XGBoost,Banten,2025-09-01,2025-10-01,25.955,25.957,0.002,0.002,25.835,0.12,0.122
-Pooled,XGBoost,Banten,2025-10-01,2025-11-01,25.38,25.652,0.273,0.273,25.519,-0.139,0.133
-Pooled,XGBoost,Banten,2025-11-01,2025-12-01,25.454,25.295,-0.16,0.16,25.093,0.361,0.202
-Pooled,XGBoost,Banten,2025-12-01,2026-01-01,24.943,25.117,0.174,0.174,25.029,-0.086,0.087
-Pooled,XGBoost,Banten,2026-01-01,2026-02-01,25.347,25.298,-0.049,0.049,25.14,0.207,0.158
-Pooled,XGBoost,Banten,2026-02-01,2026-03-01,25.681,25.438,-0.243,0.243,25.413,0.268,0.025
-Pooled,XGBoost,Banten,2026-03-01,2026-04-01,26.092,25.722,-0.37,0.37,25.621,0.471,0.101
-Pooled,XGBoost,Banten,2026-04-01,2026-05-01,26.252,26.031,-0.221,0.221,25.797,0.455,0.234
-Pooled,XGBoost,Banten,2026-05-01,2026-06-01,26.323,26.144,-0.18,0.18,25.523,0.8,0.621
-Pooled,XGBoost,Banten,2026-06-01,2026-07-01,26.278,25.631,-0.647,0.647,25.216,1.063,0.415
-Pooled,XGBoost,Banten,2026-07-01,2026-08-01,26.73,26.087,-0.643,0.643,25.362,1.368,0.724
-Pooled,XGBoost,Jakarta,2025-08-01,2025-09-01,26.932,27.005,0.074,0.074,27.158,-0.226,-0.152
-Pooled,XGBoost,Jakarta,2025-09-01,2025-10-01,26.932,26.88,-0.052,0.052,27.123,-0.191,-0.243
-Pooled,XGBoost,Jakarta,2025-10-01,2025-11-01,26.555,26.547,-0.007,0.007,26.482,0.072,0.065
-Pooled,XGBoost,Jakarta,2025-11-01,2025-12-01,26.418,26.109,-0.309,0.309,25.973,0.445,0.136
-Pooled,XGBoost,Jakarta,2025-12-01,2026-01-01,25.445,26.175,0.73,0.73,25.676,-0.231,0.499
-Pooled,XGBoost,Jakarta,2026-01-01,2026-02-01,25.902,26.261,0.359,0.359,25.688,0.213,0.572
-Pooled,XGBoost,Jakarta,2026-02-01,2026-03-01,26.281,26.181,-0.1,0.1,26.04,0.241,0.141
-Pooled,XGBoost,Jakarta,2026-03-01,2026-04-01,26.85,26.48,-0.369,0.369,26.262,0.588,0.219
-Pooled,XGBoost,Jakarta,2026-04-01,2026-05-01,26.925,26.861,-0.064,0.064,26.419,0.506,0.442
-Pooled,XGBoost,Jakarta,2026-05-01,2026-06-01,27.288,26.728,-0.56,0.56,26.278,1.009,0.449
-Pooled,XGBoost,Jakarta,2026-06-01,2026-07-01,27.635,26.649,-0.986,0.986,26.243,1.392,0.406
-Pooled,XGBoost,Jakarta,2026-07-01,2026-08-01,27.843,26.995,-0.848,0.848,26.681,1.162,0.314
-Pooled,XGBoost,Jawa Barat,2025-08-01,2025-09-01,24.19,24.355,0.165,0.165,24.136,0.054,0.219
-Pooled,XGBoost,Jawa Barat,2025-09-01,2025-10-01,24.398,24.511,0.113,0.113,24.316,0.082,0.194
-Pooled,XGBoost,Jawa Barat,2025-10-01,2025-11-01,23.885,24.035,0.15,0.15,23.953,-0.068,0.082
-Pooled,XGBoost,Jawa Barat,2025-11-01,2025-12-01,24.023,23.735,-0.288,0.288,23.61,0.413,0.125
-Pooled,XGBoost,Jawa Barat,2025-12-01,2026-01-01,23.31,23.59,0.28,0.28,23.433,-0.123,0.157
-Pooled,XGBoost,Jawa Barat,2026-01-01,2026-02-01,23.532,23.666,0.134,0.134,23.462,0.07,0.204
-Pooled,XGBoost,Jawa Barat,2026-02-01,2026-03-01,23.895,23.845,-0.051,0.051,23.727,0.168,0.117
+Per-provinsi,HistGradientBoosting,Banten,2025-08-01,2025-09-01,25.801,25.743,-0.058,0.058,25.697,0.104,0.046
+Per-provinsi,HistGradientBoosting,Banten,2025-09-01,2025-10-01,25.955,25.892,-0.063,0.063,25.835,0.12,0.057
+Per-provinsi,HistGradientBoosting,Banten,2025-10-01,2025-11-01,25.38,25.607,0.228,0.228,25.519,-0.139,0.089
+Per-provinsi,HistGradientBoosting,Banten,2025-11-01,2025-12-01,25.454,25.353,-0.101,0.101,25.093,0.361,0.26
+Per-provinsi,HistGradientBoosting,Banten,2025-12-01,2026-01-01,24.943,25.172,0.229,0.229,25.029,-0.086,0.143
+Per-provinsi,HistGradientBoosting,Banten,2026-01-01,2026-02-01,25.347,25.271,-0.077,0.077,25.14,0.207,0.13
+Per-provinsi,HistGradientBoosting,Banten,2026-02-01,2026-03-01,25.681,25.543,-0.137,0.137,25.413,0.268,0.13
+Per-provinsi,HistGradientBoosting,Banten,2026-03-01,2026-04-01,26.092,25.633,-0.46,0.46,25.621,0.471,0.012
+Per-provinsi,HistGradientBoosting,Banten,2026-04-01,2026-05-01,26.252,25.737,-0.515,0.515,25.797,0.455,-0.061
+Per-provinsi,HistGradientBoosting,Banten,2026-05-01,2026-06-01,26.323,25.569,-0.754,0.754,25.523,0.8,0.046
+Per-provinsi,HistGradientBoosting,Banten,2026-06-01,2026-07-01,26.278,25.457,-0.821,0.821,25.216,1.063,0.242
+Per-provinsi,HistGradientBoosting,Banten,2026-07-01,2026-08-01,26.73,25.817,-0.913,0.913,25.362,1.368,0.455
+Per-provinsi,HistGradientBoosting,Jakarta,2025-08-01,2025-09-01,26.932,27.371,0.439,0.439,27.158,-0.226,0.213
+Per-provinsi,HistGradientBoosting,Jakarta,2025-09-01,2025-10-01,26.932,27.194,0.262,0.262,27.123,-0.191,0.071
+Per-provinsi,HistGradientBoosting,Jakarta,2025-10-01,2025-11-01,26.555,27.094,0.54,0.54,26.482,0.072,0.612
+Per-provinsi,HistGradientBoosting,Jakarta,2025-11-01,2025-12-01,26.418,26.655,0.237,0.237,25.973,0.445,0.682
+Per-provinsi,HistGradientBoosting,Jakarta,2025-12-01,2026-01-01,25.445,26.327,0.883,0.883,25.676,-0.231,0.652
+Per-provinsi,HistGradientBoosting,Jakarta,2026-01-01,2026-02-01,25.902,26.214,0.312,0.312,25.688,0.213,0.526
+Per-provinsi,HistGradientBoosting,Jakarta,2026-02-01,2026-03-01,26.281,26.654,0.374,0.374,26.04,0.241,0.614
+Per-provinsi,HistGradientBoosting,Jakarta,2026-03-01,2026-04-01,26.85,26.781,-0.069,0.069,26.262,0.588,0.519
+Per-provinsi,HistGradientBoosting,Jakarta,2026-04-01,2026-05-01,26.925,26.577,-0.348,0.348,26.419,0.506,0.158
+Per-provinsi,HistGradientBoosting,Jakarta,2026-05-01,2026-06-01,27.288,26.497,-0.791,0.791,26.278,1.009,0.219
+Per-provinsi,HistGradientBoosting,Jakarta,2026-06-01,2026-07-01,27.635,26.541,-1.095,1.095,26.243,1.392,0.298
+Per-provinsi,HistGradientBoosting,Jakarta,2026-07-01,2026-08-01,27.843,27.213,-0.63,0.63,26.681,1.162,0.531
+Per-provinsi,HistGradientBoosting,Jawa Barat,2025-08-01,2025-09-01,24.19,24.062,-0.128,0.128,24.136,0.054,-0.074
+Per-provinsi,HistGradientBoosting,Jawa Barat,2025-09-01,2025-10-01,24.398,24.113,-0.285,0.285,24.316,0.082,-0.203
+Per-provinsi,HistGradientBoosting,Jawa Barat,2025-10-01,2025-11-01,23.885,23.886,0.001,0.001,23.953,-0.068,-0.067
+Per-provinsi,HistGradientBoosting,Jawa Barat,2025-11-01,2025-12-01,24.023,23.757,-0.267,0.267,23.61,0.413,0.146
+Per-provinsi,HistGradientBoosting,Jawa Barat,2025-12-01,2026-01-01,23.31,23.623,0.313,0.313,23.433,-0.123,0.19
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-01-01,2026-02-01,23.532,23.645,0.113,0.113,23.462,0.07,0.183
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-02-01,2026-03-01,23.895,23.905,0.01,0.01,23.727,0.168,0.178
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-03-01,2026-04-01,24.338,23.962,-0.376,0.376,23.951,0.387,0.011
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-04-01,2026-05-01,24.468,24.04,-0.428,0.428,24.052,0.416,-0.013
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-05-01,2026-06-01,24.299,23.833,-0.466,0.466,23.742,0.557,0.091
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-06-01,2026-07-01,23.955,23.58,-0.375,0.375,23.454,0.501,0.126
+Per-provinsi,HistGradientBoosting,Jawa Barat,2026-07-01,2026-08-01,24.7,24.099,-0.6,0.6,23.67,1.03,0.429
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.124,0.035,0.035,25.173,-0.084,-0.049
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.14,-0.282,0.282,25.433,-0.01,-0.293
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.984,0.296,0.296,24.988,-0.301,-0.004
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.601,-0.251,0.251,24.499,0.353,0.102
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.382,0.098,0.098,24.324,-0.041,0.058
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.529,0.176,0.176,24.362,-0.01,0.166
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.674,-0.018,0.018,24.607,0.085,0.067
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-03-01,2026-04-01,25.262,24.863,-0.399,0.399,24.823,0.439,0.04
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.861,-0.508,0.508,24.92,0.449,-0.059
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.799,-0.504,0.504,24.646,0.657,0.153
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.504,-0.217,0.217,24.363,0.358,0.141
+Per-provinsi,HistGradientBoosting,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.928,-0.459,0.459,24.55,0.838,0.379
+Per-provinsi,HistGradientBoosting,Jawa Timur,2025-08-01,2025-09-01,25.332,25.319,-0.013,0.013,24.992,0.34,0.327
+Per-provinsi,HistGradientBoosting,Jawa Timur,2025-09-01,2025-10-01,25.769,25.176,-0.593,0.593,25.601,0.169,-0.425
+Per-provinsi,HistGradientBoosting,Jawa Timur,2025-10-01,2025-11-01,24.953,25.081,0.128,0.128,25.387,-0.434,-0.306
+Per-provinsi,HistGradientBoosting,Jawa Timur,2025-11-01,2025-12-01,25.175,24.797,-0.377,0.377,24.773,0.401,0.024
+Per-provinsi,HistGradientBoosting,Jawa Timur,2025-12-01,2026-01-01,24.489,24.714,0.225,0.225,24.533,-0.044,0.181
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-01-01,2026-02-01,24.493,24.767,0.275,0.275,24.521,-0.029,0.246
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-02-01,2026-03-01,24.811,24.947,0.137,0.137,24.746,0.064,0.201
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-03-01,2026-04-01,25.286,25.01,-0.276,0.276,24.912,0.374,0.098
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-04-01,2026-05-01,25.26,24.961,-0.299,0.299,24.918,0.342,0.043
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-05-01,2026-06-01,24.866,24.734,-0.132,0.132,24.533,0.333,0.2
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-06-01,2026-07-01,24.208,24.434,0.226,0.226,24.124,0.085,0.31
+Per-provinsi,HistGradientBoosting,Jawa Timur,2026-07-01,2026-08-01,24.806,24.481,-0.325,0.325,24.252,0.554,0.229
+Per-provinsi,HistGradientBoosting,Yogyakarta,2025-08-01,2025-09-01,25.25,25.109,-0.14,0.14,24.471,0.778,0.638
+Per-provinsi,HistGradientBoosting,Yogyakarta,2025-09-01,2025-10-01,25.401,25.408,0.007,0.007,25.065,0.337,0.344
+Per-provinsi,HistGradientBoosting,Yogyakarta,2025-10-01,2025-11-01,24.865,25.439,0.575,0.575,25.071,-0.207,0.368
+Per-provinsi,HistGradientBoosting,Yogyakarta,2025-11-01,2025-12-01,25.323,25.371,0.048,0.048,24.75,0.574,0.622
+Per-provinsi,HistGradientBoosting,Yogyakarta,2025-12-01,2026-01-01,24.927,25.205,0.279,0.279,24.719,0.208,0.487
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-01-01,2026-02-01,24.908,25.366,0.458,0.458,24.808,0.1,0.558
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-02-01,2026-03-01,25.133,25.336,0.203,0.203,24.988,0.144,0.347
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-03-01,2026-04-01,25.703,25.409,-0.294,0.294,25.203,0.499,0.205
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-04-01,2026-05-01,25.682,25.458,-0.224,0.224,25.2,0.482,0.258
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-05-01,2026-06-01,25.448,25.274,-0.175,0.175,24.744,0.704,0.529
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-06-01,2026-07-01,24.36,24.644,0.285,0.285,24.083,0.277,0.562
+Per-provinsi,HistGradientBoosting,Yogyakarta,2026-07-01,2026-08-01,24.627,24.219,-0.409,0.409,23.958,0.669,0.26
+Per-provinsi,XGBoost,Banten,2025-08-01,2025-09-01,25.801,25.691,-0.11,0.11,25.697,0.104,-0.006
+Per-provinsi,XGBoost,Banten,2025-09-01,2025-10-01,25.955,25.912,-0.043,0.043,25.835,0.12,0.077
+Per-provinsi,XGBoost,Banten,2025-10-01,2025-11-01,25.38,25.829,0.449,0.449,25.519,-0.139,0.31
+Per-provinsi,XGBoost,Banten,2025-11-01,2025-12-01,25.454,25.267,-0.187,0.187,25.093,0.361,0.174
+Per-provinsi,XGBoost,Banten,2025-12-01,2026-01-01,24.943,25.143,0.2,0.2,25.029,-0.086,0.114
+Per-provinsi,XGBoost,Banten,2026-01-01,2026-02-01,25.347,25.346,-0.002,0.002,25.14,0.207,0.205
+Per-provinsi,XGBoost,Banten,2026-02-01,2026-03-01,25.681,25.582,-0.099,0.099,25.413,0.268,0.169
+Per-provinsi,XGBoost,Banten,2026-03-01,2026-04-01,26.092,25.671,-0.421,0.421,25.621,0.471,0.05
+Per-provinsi,XGBoost,Banten,2026-04-01,2026-05-01,26.252,25.725,-0.527,0.527,25.797,0.455,-0.073
+Per-provinsi,XGBoost,Banten,2026-05-01,2026-06-01,26.323,25.608,-0.715,0.715,25.523,0.8,0.085
+Per-provinsi,XGBoost,Banten,2026-06-01,2026-07-01,26.278,25.412,-0.866,0.866,25.216,1.063,0.196
+Per-provinsi,XGBoost,Banten,2026-07-01,2026-08-01,26.73,25.769,-0.961,0.961,25.362,1.368,0.407
+Per-provinsi,XGBoost,Jakarta,2025-08-01,2025-09-01,26.932,27.399,0.467,0.467,27.158,-0.226,0.241
+Per-provinsi,XGBoost,Jakarta,2025-09-01,2025-10-01,26.932,27.228,0.295,0.295,27.123,-0.191,0.104
+Per-provinsi,XGBoost,Jakarta,2025-10-01,2025-11-01,26.555,27.079,0.524,0.524,26.482,0.072,0.597
+Per-provinsi,XGBoost,Jakarta,2025-11-01,2025-12-01,26.418,26.75,0.331,0.331,25.973,0.445,0.777
+Per-provinsi,XGBoost,Jakarta,2025-12-01,2026-01-01,25.445,26.398,0.954,0.954,25.676,-0.231,0.723
+Per-provinsi,XGBoost,Jakarta,2026-01-01,2026-02-01,25.902,26.279,0.377,0.377,25.688,0.213,0.59
+Per-provinsi,XGBoost,Jakarta,2026-02-01,2026-03-01,26.281,26.639,0.358,0.358,26.04,0.241,0.599
+Per-provinsi,XGBoost,Jakarta,2026-03-01,2026-04-01,26.85,26.785,-0.065,0.065,26.262,0.588,0.523
+Per-provinsi,XGBoost,Jakarta,2026-04-01,2026-05-01,26.925,26.915,-0.01,0.01,26.419,0.506,0.496
+Per-provinsi,XGBoost,Jakarta,2026-05-01,2026-06-01,27.288,26.78,-0.508,0.508,26.278,1.009,0.501
+Per-provinsi,XGBoost,Jakarta,2026-06-01,2026-07-01,27.635,26.863,-0.773,0.773,26.243,1.392,0.62
+Per-provinsi,XGBoost,Jakarta,2026-07-01,2026-08-01,27.843,27.343,-0.5,0.5,26.681,1.162,0.662
+Per-provinsi,XGBoost,Jawa Barat,2025-08-01,2025-09-01,24.19,24.126,-0.064,0.064,24.136,0.054,-0.01
+Per-provinsi,XGBoost,Jawa Barat,2025-09-01,2025-10-01,24.398,24.109,-0.289,0.289,24.316,0.082,-0.207
+Per-provinsi,XGBoost,Jawa Barat,2025-10-01,2025-11-01,23.885,23.938,0.053,0.053,23.953,-0.068,-0.015
+Per-provinsi,XGBoost,Jawa Barat,2025-11-01,2025-12-01,24.023,23.786,-0.237,0.237,23.61,0.413,0.176
+Per-provinsi,XGBoost,Jawa Barat,2025-12-01,2026-01-01,23.31,23.59,0.28,0.28,23.433,-0.123,0.157
+Per-provinsi,XGBoost,Jawa Barat,2026-01-01,2026-02-01,23.532,23.673,0.142,0.142,23.462,0.07,0.211
+Per-provinsi,XGBoost,Jawa Barat,2026-02-01,2026-03-01,23.895,23.905,0.009,0.009,23.727,0.168,0.177
+Per-provinsi,XGBoost,Jawa Barat,2026-03-01,2026-04-01,24.338,24.03,-0.308,0.308,23.951,0.387,0.079
+Per-provinsi,XGBoost,Jawa Barat,2026-04-01,2026-05-01,24.468,24.102,-0.366,0.366,24.052,0.416,0.049
+Per-provinsi,XGBoost,Jawa Barat,2026-05-01,2026-06-01,24.299,23.876,-0.423,0.423,23.742,0.557,0.134
+Per-provinsi,XGBoost,Jawa Barat,2026-06-01,2026-07-01,23.955,23.562,-0.393,0.393,23.454,0.501,0.108
+Per-provinsi,XGBoost,Jawa Barat,2026-07-01,2026-08-01,24.7,24.07,-0.63,0.63,23.67,1.03,0.4
+Per-provinsi,XGBoost,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.227,0.138,0.138,25.173,-0.084,0.055
+Per-provinsi,XGBoost,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.13,-0.293,0.293,25.433,-0.01,-0.303
+Per-provinsi,XGBoost,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.894,0.206,0.206,24.988,-0.301,-0.094
+Per-provinsi,XGBoost,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.615,-0.238,0.238,24.499,0.353,0.116
+Per-provinsi,XGBoost,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.406,0.123,0.123,24.324,-0.041,0.082
+Per-provinsi,XGBoost,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.483,0.131,0.131,24.362,-0.01,0.121
+Per-provinsi,XGBoost,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.738,0.046,0.046,24.607,0.085,0.13
+Per-provinsi,XGBoost,Jawa Tengah,2026-03-01,2026-04-01,25.262,24.845,-0.416,0.416,24.823,0.439,0.022
+Per-provinsi,XGBoost,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.754,-0.615,0.615,24.92,0.449,-0.167
+Per-provinsi,XGBoost,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.746,-0.557,0.557,24.646,0.657,0.1
+Per-provinsi,XGBoost,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.496,-0.226,0.226,24.363,0.358,0.132
+Per-provinsi,XGBoost,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.787,-0.601,0.601,24.55,0.838,0.237
+Per-provinsi,XGBoost,Jawa Timur,2025-08-01,2025-09-01,25.332,25.269,-0.062,0.062,24.992,0.34,0.277
+Per-provinsi,XGBoost,Jawa Timur,2025-09-01,2025-10-01,25.769,25.273,-0.497,0.497,25.601,0.169,-0.328
+Per-provinsi,XGBoost,Jawa Timur,2025-10-01,2025-11-01,24.953,25.031,0.078,0.078,25.387,-0.434,-0.356
+Per-provinsi,XGBoost,Jawa Timur,2025-11-01,2025-12-01,25.175,24.682,-0.492,0.492,24.773,0.401,-0.091
+Per-provinsi,XGBoost,Jawa Timur,2025-12-01,2026-01-01,24.489,24.563,0.074,0.074,24.533,-0.044,0.03
+Per-provinsi,XGBoost,Jawa Timur,2026-01-01,2026-02-01,24.493,24.756,0.263,0.263,24.521,-0.029,0.235
+Per-provinsi,XGBoost,Jawa Timur,2026-02-01,2026-03-01,24.811,24.933,0.122,0.122,24.746,0.064,0.187
+Per-provinsi,XGBoost,Jawa Timur,2026-03-01,2026-04-01,25.286,24.848,-0.438,0.438,24.912,0.374,-0.064
+Per-provinsi,XGBoost,Jawa Timur,2026-04-01,2026-05-01,25.26,24.865,-0.395,0.395,24.918,0.342,-0.053
+Per-provinsi,XGBoost,Jawa Timur,2026-05-01,2026-06-01,24.866,24.765,-0.101,0.101,24.533,0.333,0.232
+Per-provinsi,XGBoost,Jawa Timur,2026-06-01,2026-07-01,24.208,24.4,0.192,0.192,24.124,0.085,0.276
+Per-provinsi,XGBoost,Jawa Timur,2026-07-01,2026-08-01,24.806,24.429,-0.377,0.377,24.252,0.554,0.177
+Per-provinsi,XGBoost,Yogyakarta,2025-08-01,2025-09-01,25.25,25.25,0.0,0.0,24.471,0.778,0.778
+Per-provinsi,XGBoost,Yogyakarta,2025-09-01,2025-10-01,25.401,25.451,0.049,0.049,25.065,0.337,0.386
+Per-provinsi,XGBoost,Yogyakarta,2025-10-01,2025-11-01,24.865,25.436,0.571,0.571,25.071,-0.207,0.365
+Per-provinsi,XGBoost,Yogyakarta,2025-11-01,2025-12-01,25.323,25.24,-0.083,0.083,24.75,0.574,0.491
+Per-provinsi,XGBoost,Yogyakarta,2025-12-01,2026-01-01,24.927,25.163,0.236,0.236,24.719,0.208,0.444
+Per-provinsi,XGBoost,Yogyakarta,2026-01-01,2026-02-01,24.908,25.248,0.34,0.34,24.808,0.1,0.44
+Per-provinsi,XGBoost,Yogyakarta,2026-02-01,2026-03-01,25.133,25.25,0.117,0.117,24.988,0.144,0.261
+Per-provinsi,XGBoost,Yogyakarta,2026-03-01,2026-04-01,25.703,25.349,-0.354,0.354,25.203,0.499,0.146
+Per-provinsi,XGBoost,Yogyakarta,2026-04-01,2026-05-01,25.682,25.376,-0.306,0.306,25.2,0.482,0.176
+Per-provinsi,XGBoost,Yogyakarta,2026-05-01,2026-06-01,25.448,25.203,-0.246,0.246,24.744,0.704,0.458
+Per-provinsi,XGBoost,Yogyakarta,2026-06-01,2026-07-01,24.36,24.63,0.27,0.27,24.083,0.277,0.547
+Per-provinsi,XGBoost,Yogyakarta,2026-07-01,2026-08-01,24.627,24.192,-0.435,0.435,23.958,0.669,0.234
+Pooled,HistGradientBoosting,Banten,2025-08-01,2025-09-01,25.801,25.8,-0.001,0.001,25.697,0.104,0.103
+Pooled,HistGradientBoosting,Banten,2025-09-01,2025-10-01,25.955,26.017,0.062,0.062,25.835,0.12,0.182
+Pooled,HistGradientBoosting,Banten,2025-10-01,2025-11-01,25.38,25.628,0.248,0.248,25.519,-0.139,0.109
+Pooled,HistGradientBoosting,Banten,2025-11-01,2025-12-01,25.454,25.356,-0.098,0.098,25.093,0.361,0.263
+Pooled,HistGradientBoosting,Banten,2025-12-01,2026-01-01,24.943,24.999,0.056,0.056,25.029,-0.086,-0.03
+Pooled,HistGradientBoosting,Banten,2026-01-01,2026-02-01,25.347,25.176,-0.171,0.171,25.14,0.207,0.036
+Pooled,HistGradientBoosting,Banten,2026-02-01,2026-03-01,25.681,25.505,-0.176,0.176,25.413,0.268,0.092
+Pooled,HistGradientBoosting,Banten,2026-03-01,2026-04-01,26.092,25.674,-0.418,0.418,25.621,0.471,0.053
+Pooled,HistGradientBoosting,Banten,2026-04-01,2026-05-01,26.252,25.776,-0.475,0.475,25.797,0.455,-0.021
+Pooled,HistGradientBoosting,Banten,2026-05-01,2026-06-01,26.323,25.652,-0.671,0.671,25.523,0.8,0.129
+Pooled,HistGradientBoosting,Banten,2026-06-01,2026-07-01,26.278,25.519,-0.759,0.759,25.216,1.063,0.303
+Pooled,HistGradientBoosting,Banten,2026-07-01,2026-08-01,26.73,25.88,-0.851,0.851,25.362,1.368,0.517
+Pooled,HistGradientBoosting,Jakarta,2025-08-01,2025-09-01,26.932,27.258,0.326,0.326,27.158,-0.226,0.1
+Pooled,HistGradientBoosting,Jakarta,2025-09-01,2025-10-01,26.932,26.946,0.014,0.014,27.123,-0.191,-0.177
+Pooled,HistGradientBoosting,Jakarta,2025-10-01,2025-11-01,26.555,26.728,0.173,0.173,26.482,0.072,0.246
+Pooled,HistGradientBoosting,Jakarta,2025-11-01,2025-12-01,26.418,26.533,0.115,0.115,25.973,0.445,0.561
+Pooled,HistGradientBoosting,Jakarta,2025-12-01,2026-01-01,25.445,26.029,0.585,0.585,25.676,-0.231,0.354
+Pooled,HistGradientBoosting,Jakarta,2026-01-01,2026-02-01,25.902,26.084,0.182,0.182,25.688,0.213,0.396
+Pooled,HistGradientBoosting,Jakarta,2026-02-01,2026-03-01,26.281,26.305,0.025,0.025,26.04,0.241,0.265
+Pooled,HistGradientBoosting,Jakarta,2026-03-01,2026-04-01,26.85,26.416,-0.434,0.434,26.262,0.588,0.154
+Pooled,HistGradientBoosting,Jakarta,2026-04-01,2026-05-01,26.925,26.576,-0.349,0.349,26.419,0.506,0.157
+Pooled,HistGradientBoosting,Jakarta,2026-05-01,2026-06-01,27.288,26.519,-0.768,0.768,26.278,1.009,0.241
+Pooled,HistGradientBoosting,Jakarta,2026-06-01,2026-07-01,27.635,26.808,-0.828,0.828,26.243,1.392,0.564
+Pooled,HistGradientBoosting,Jakarta,2026-07-01,2026-08-01,27.843,27.13,-0.713,0.713,26.681,1.162,0.448
+Pooled,HistGradientBoosting,Jawa Barat,2025-08-01,2025-09-01,24.19,24.056,-0.134,0.134,24.136,0.054,-0.08
+Pooled,HistGradientBoosting,Jawa Barat,2025-09-01,2025-10-01,24.398,24.086,-0.312,0.312,24.316,0.082,-0.23
+Pooled,HistGradientBoosting,Jawa Barat,2025-10-01,2025-11-01,23.885,23.946,0.062,0.062,23.953,-0.068,-0.007
+Pooled,HistGradientBoosting,Jawa Barat,2025-11-01,2025-12-01,24.023,23.78,-0.243,0.243,23.61,0.413,0.17
+Pooled,HistGradientBoosting,Jawa Barat,2025-12-01,2026-01-01,23.31,23.514,0.204,0.204,23.433,-0.123,0.081
+Pooled,HistGradientBoosting,Jawa Barat,2026-01-01,2026-02-01,23.532,23.603,0.071,0.071,23.462,0.07,0.141
+Pooled,HistGradientBoosting,Jawa Barat,2026-02-01,2026-03-01,23.895,23.748,-0.148,0.148,23.727,0.168,0.02
+Pooled,HistGradientBoosting,Jawa Barat,2026-03-01,2026-04-01,24.338,23.898,-0.44,0.44,23.951,0.387,-0.053
+Pooled,HistGradientBoosting,Jawa Barat,2026-04-01,2026-05-01,24.468,24.055,-0.413,0.413,24.052,0.416,0.003
+Pooled,HistGradientBoosting,Jawa Barat,2026-05-01,2026-06-01,24.299,23.877,-0.422,0.422,23.742,0.557,0.136
+Pooled,HistGradientBoosting,Jawa Barat,2026-06-01,2026-07-01,23.955,23.494,-0.461,0.461,23.454,0.501,0.04
+Pooled,HistGradientBoosting,Jawa Barat,2026-07-01,2026-08-01,24.7,24.0,-0.699,0.699,23.67,1.03,0.33
+Pooled,HistGradientBoosting,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.234,0.145,0.145,25.173,-0.084,0.062
+Pooled,HistGradientBoosting,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.066,-0.357,0.357,25.433,-0.01,-0.367
+Pooled,HistGradientBoosting,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.765,0.077,0.077,24.988,-0.301,-0.223
+Pooled,HistGradientBoosting,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.64,-0.212,0.212,24.499,0.353,0.141
+Pooled,HistGradientBoosting,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.445,0.161,0.161,24.324,-0.041,0.12
+Pooled,HistGradientBoosting,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.464,0.111,0.111,24.362,-0.01,0.101
+Pooled,HistGradientBoosting,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.734,0.042,0.042,24.607,0.085,0.126
+Pooled,HistGradientBoosting,Jawa Tengah,2026-03-01,2026-04-01,25.262,24.909,-0.353,0.353,24.823,0.439,0.086
+Pooled,HistGradientBoosting,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.919,-0.45,0.45,24.92,0.449,-0.001
+Pooled,HistGradientBoosting,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.896,-0.407,0.407,24.646,0.657,0.25
+Pooled,HistGradientBoosting,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.516,-0.206,0.206,24.363,0.358,0.152
+Pooled,HistGradientBoosting,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.429,-0.959,0.959,24.55,0.838,-0.121
+Pooled,HistGradientBoosting,Jawa Timur,2025-08-01,2025-09-01,25.332,25.269,-0.062,0.062,24.992,0.34,0.277
+Pooled,HistGradientBoosting,Jawa Timur,2025-09-01,2025-10-01,25.769,25.265,-0.504,0.504,25.601,0.169,-0.335
+Pooled,HistGradientBoosting,Jawa Timur,2025-10-01,2025-11-01,24.953,24.961,0.008,0.008,25.387,-0.434,-0.426
+Pooled,HistGradientBoosting,Jawa Timur,2025-11-01,2025-12-01,25.175,24.707,-0.468,0.468,24.773,0.401,-0.067
+Pooled,HistGradientBoosting,Jawa Timur,2025-12-01,2026-01-01,24.489,24.612,0.123,0.123,24.533,-0.044,0.079
+Pooled,HistGradientBoosting,Jawa Timur,2026-01-01,2026-02-01,24.493,24.638,0.145,0.145,24.521,-0.029,0.116
+Pooled,HistGradientBoosting,Jawa Timur,2026-02-01,2026-03-01,24.811,24.797,-0.014,0.014,24.746,0.064,0.051
+Pooled,HistGradientBoosting,Jawa Timur,2026-03-01,2026-04-01,25.286,24.892,-0.395,0.395,24.912,0.374,-0.021
+Pooled,HistGradientBoosting,Jawa Timur,2026-04-01,2026-05-01,25.26,25.029,-0.231,0.231,24.918,0.342,0.111
+Pooled,HistGradientBoosting,Jawa Timur,2026-05-01,2026-06-01,24.866,24.846,-0.02,0.02,24.533,0.333,0.312
+Pooled,HistGradientBoosting,Jawa Timur,2026-06-01,2026-07-01,24.208,24.346,0.138,0.138,24.124,0.085,0.223
+Pooled,HistGradientBoosting,Jawa Timur,2026-07-01,2026-08-01,24.806,24.131,-0.674,0.674,24.252,0.554,-0.12
+Pooled,HistGradientBoosting,Yogyakarta,2025-08-01,2025-09-01,25.25,25.198,-0.052,0.052,24.471,0.778,0.726
+Pooled,HistGradientBoosting,Yogyakarta,2025-09-01,2025-10-01,25.401,25.394,-0.007,0.007,25.065,0.337,0.33
+Pooled,HistGradientBoosting,Yogyakarta,2025-10-01,2025-11-01,24.865,25.07,0.205,0.205,25.071,-0.207,-0.002
+Pooled,HistGradientBoosting,Yogyakarta,2025-11-01,2025-12-01,25.323,24.797,-0.526,0.526,24.75,0.574,0.047
+Pooled,HistGradientBoosting,Yogyakarta,2025-12-01,2026-01-01,24.927,24.641,-0.286,0.286,24.719,0.208,-0.078
+Pooled,HistGradientBoosting,Yogyakarta,2026-01-01,2026-02-01,24.908,24.841,-0.067,0.067,24.808,0.1,0.033
+Pooled,HistGradientBoosting,Yogyakarta,2026-02-01,2026-03-01,25.133,24.977,-0.156,0.156,24.988,0.144,-0.012
+Pooled,HistGradientBoosting,Yogyakarta,2026-03-01,2026-04-01,25.703,25.193,-0.51,0.51,25.203,0.499,-0.011
+Pooled,HistGradientBoosting,Yogyakarta,2026-04-01,2026-05-01,25.682,25.26,-0.422,0.422,25.2,0.482,0.06
+Pooled,HistGradientBoosting,Yogyakarta,2026-05-01,2026-06-01,25.448,25.093,-0.356,0.356,24.744,0.704,0.348
+Pooled,HistGradientBoosting,Yogyakarta,2026-06-01,2026-07-01,24.36,24.559,0.199,0.199,24.083,0.277,0.476
+Pooled,HistGradientBoosting,Yogyakarta,2026-07-01,2026-08-01,24.627,24.642,0.015,0.015,23.958,0.669,0.684
+Pooled,XGBoost,Banten,2025-08-01,2025-09-01,25.801,25.998,0.196,0.196,25.697,0.104,0.3
+Pooled,XGBoost,Banten,2025-09-01,2025-10-01,25.955,26.115,0.16,0.16,25.835,0.12,0.28
+Pooled,XGBoost,Banten,2025-10-01,2025-11-01,25.38,25.796,0.416,0.416,25.519,-0.139,0.277
+Pooled,XGBoost,Banten,2025-11-01,2025-12-01,25.454,25.529,0.075,0.075,25.093,0.361,0.436
+Pooled,XGBoost,Banten,2025-12-01,2026-01-01,24.943,25.009,0.066,0.066,25.029,-0.086,-0.02
+Pooled,XGBoost,Banten,2026-01-01,2026-02-01,25.347,25.222,-0.125,0.125,25.14,0.207,0.082
+Pooled,XGBoost,Banten,2026-02-01,2026-03-01,25.681,25.495,-0.186,0.186,25.413,0.268,0.082
+Pooled,XGBoost,Banten,2026-03-01,2026-04-01,26.092,25.679,-0.413,0.413,25.621,0.471,0.058
+Pooled,XGBoost,Banten,2026-04-01,2026-05-01,26.252,25.776,-0.476,0.476,25.797,0.455,-0.022
+Pooled,XGBoost,Banten,2026-05-01,2026-06-01,26.323,25.889,-0.434,0.434,25.523,0.8,0.366
+Pooled,XGBoost,Banten,2026-06-01,2026-07-01,26.278,25.516,-0.762,0.762,25.216,1.063,0.3
+Pooled,XGBoost,Banten,2026-07-01,2026-08-01,26.73,25.988,-0.742,0.742,25.362,1.368,0.626
+Pooled,XGBoost,Jakarta,2025-08-01,2025-09-01,26.932,27.267,0.335,0.335,27.158,-0.226,0.109
+Pooled,XGBoost,Jakarta,2025-09-01,2025-10-01,26.932,27.179,0.247,0.247,27.123,-0.191,0.056
+Pooled,XGBoost,Jakarta,2025-10-01,2025-11-01,26.555,26.594,0.039,0.039,26.482,0.072,0.112
+Pooled,XGBoost,Jakarta,2025-11-01,2025-12-01,26.418,26.395,-0.024,0.024,25.973,0.445,0.422
+Pooled,XGBoost,Jakarta,2025-12-01,2026-01-01,25.445,26.138,0.694,0.694,25.676,-0.231,0.463
+Pooled,XGBoost,Jakarta,2026-01-01,2026-02-01,25.902,26.281,0.38,0.38,25.688,0.213,0.593
+Pooled,XGBoost,Jakarta,2026-02-01,2026-03-01,26.281,26.409,0.128,0.128,26.04,0.241,0.369
+Pooled,XGBoost,Jakarta,2026-03-01,2026-04-01,26.85,26.673,-0.177,0.177,26.262,0.588,0.411
+Pooled,XGBoost,Jakarta,2026-04-01,2026-05-01,26.925,26.67,-0.255,0.255,26.419,0.506,0.251
+Pooled,XGBoost,Jakarta,2026-05-01,2026-06-01,27.288,26.661,-0.627,0.627,26.278,1.009,0.382
+Pooled,XGBoost,Jakarta,2026-06-01,2026-07-01,27.635,26.743,-0.893,0.893,26.243,1.392,0.499
+Pooled,XGBoost,Jakarta,2026-07-01,2026-08-01,27.843,27.242,-0.601,0.601,26.681,1.162,0.56
+Pooled,XGBoost,Jawa Barat,2025-08-01,2025-09-01,24.19,24.42,0.23,0.23,24.136,0.054,0.284
+Pooled,XGBoost,Jawa Barat,2025-09-01,2025-10-01,24.398,24.45,0.052,0.052,24.316,0.082,0.133
+Pooled,XGBoost,Jawa Barat,2025-10-01,2025-11-01,23.885,23.92,0.035,0.035,23.953,-0.068,-0.033
+Pooled,XGBoost,Jawa Barat,2025-11-01,2025-12-01,24.023,23.608,-0.415,0.415,23.61,0.413,-0.002
+Pooled,XGBoost,Jawa Barat,2025-12-01,2026-01-01,23.31,23.396,0.085,0.085,23.433,-0.123,-0.038
+Pooled,XGBoost,Jawa Barat,2026-01-01,2026-02-01,23.532,23.713,0.181,0.181,23.462,0.07,0.251
+Pooled,XGBoost,Jawa Barat,2026-02-01,2026-03-01,23.895,23.788,-0.107,0.107,23.727,0.168,0.061
 Pooled,XGBoost,Jawa Barat,2026-03-01,2026-04-01,24.338,23.923,-0.415,0.415,23.951,0.387,-0.028
-Pooled,XGBoost,Jawa Barat,2026-04-01,2026-05-01,24.468,24.078,-0.39,0.39,24.052,0.416,0.026
-Pooled,XGBoost,Jawa Barat,2026-05-01,2026-06-01,24.299,23.964,-0.335,0.335,23.742,0.557,0.223
-Pooled,XGBoost,Jawa Barat,2026-06-01,2026-07-01,23.955,23.6,-0.355,0.355,23.454,0.501,0.146
-Pooled,XGBoost,Jawa Barat,2026-07-01,2026-08-01,24.7,23.964,-0.736,0.736,23.67,1.03,0.294
-Pooled,XGBoost,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.291,0.201,0.201,25.173,-0.084,0.118
-Pooled,XGBoost,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.371,-0.051,0.051,25.433,-0.01,-0.062
-Pooled,XGBoost,Jawa Tengah,2025-10-01,2025-11-01,24.688,25.023,0.336,0.336,24.988,-0.301,0.035
-Pooled,XGBoost,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.7,-0.153,0.153,24.499,0.353,0.201
-Pooled,XGBoost,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.373,0.089,0.089,24.324,-0.041,0.049
-Pooled,XGBoost,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.638,0.285,0.285,24.362,-0.01,0.275
-Pooled,XGBoost,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.717,0.025,0.025,24.607,0.085,0.11
-Pooled,XGBoost,Jawa Tengah,2026-03-01,2026-04-01,25.262,25.001,-0.261,0.261,24.823,0.439,0.178
-Pooled,XGBoost,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.97,-0.399,0.399,24.92,0.449,0.05
-Pooled,XGBoost,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.921,-0.383,0.383,24.646,0.657,0.274
-Pooled,XGBoost,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.627,-0.095,0.095,24.363,0.358,0.263
-Pooled,XGBoost,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.754,-0.634,0.634,24.55,0.838,0.204
-Pooled,XGBoost,Jawa Timur,2025-08-01,2025-09-01,25.332,25.208,-0.123,0.123,24.992,0.34,0.216
-Pooled,XGBoost,Jawa Timur,2025-09-01,2025-10-01,25.769,25.521,-0.249,0.249,25.601,0.169,-0.08
-Pooled,XGBoost,Jawa Timur,2025-10-01,2025-11-01,24.953,25.103,0.15,0.15,25.387,-0.434,-0.284
-Pooled,XGBoost,Jawa Timur,2025-11-01,2025-12-01,25.175,24.757,-0.418,0.418,24.773,0.401,-0.016
-Pooled,XGBoost,Jawa Timur,2025-12-01,2026-01-01,24.489,24.624,0.135,0.135,24.533,-0.044,0.091
-Pooled,XGBoost,Jawa Timur,2026-01-01,2026-02-01,24.493,24.719,0.226,0.226,24.521,-0.029,0.197
-Pooled,XGBoost,Jawa Timur,2026-02-01,2026-03-01,24.811,24.925,0.115,0.115,24.746,0.064,0.179
-Pooled,XGBoost,Jawa Timur,2026-03-01,2026-04-01,25.286,24.938,-0.348,0.348,24.912,0.374,0.026
-Pooled,XGBoost,Jawa Timur,2026-04-01,2026-05-01,25.26,25.001,-0.259,0.259,24.918,0.342,0.083
-Pooled,XGBoost,Jawa Timur,2026-05-01,2026-06-01,24.866,24.761,-0.105,0.105,24.533,0.333,0.227
-Pooled,XGBoost,Jawa Timur,2026-06-01,2026-07-01,24.208,24.485,0.277,0.277,24.124,0.085,0.362
-Pooled,XGBoost,Jawa Timur,2026-07-01,2026-08-01,24.806,24.539,-0.266,0.266,24.252,0.554,0.288
-Pooled,XGBoost,Yogyakarta,2025-08-01,2025-09-01,25.25,25.179,-0.07,0.07,24.471,0.778,0.708
-Pooled,XGBoost,Yogyakarta,2025-09-01,2025-10-01,25.401,25.566,0.165,0.165,25.065,0.337,0.502
-Pooled,XGBoost,Yogyakarta,2025-10-01,2025-11-01,24.865,25.427,0.562,0.562,25.071,-0.207,0.356
-Pooled,XGBoost,Yogyakarta,2025-11-01,2025-12-01,25.323,25.096,-0.228,0.228,24.75,0.574,0.346
-Pooled,XGBoost,Yogyakarta,2025-12-01,2026-01-01,24.927,25.0,0.073,0.073,24.719,0.208,0.281
-Pooled,XGBoost,Yogyakarta,2026-01-01,2026-02-01,24.908,25.058,0.15,0.15,24.808,0.1,0.25
-Pooled,XGBoost,Yogyakarta,2026-02-01,2026-03-01,25.133,24.945,-0.188,0.188,24.988,0.144,-0.043
-Pooled,XGBoost,Yogyakarta,2026-03-01,2026-04-01,25.703,25.218,-0.485,0.485,25.203,0.499,0.014
-Pooled,XGBoost,Yogyakarta,2026-04-01,2026-05-01,25.682,25.322,-0.36,0.36,25.2,0.482,0.122
-Pooled,XGBoost,Yogyakarta,2026-05-01,2026-06-01,25.448,25.35,-0.098,0.098,24.744,0.704,0.606
-Pooled,XGBoost,Yogyakarta,2026-06-01,2026-07-01,24.36,24.515,0.155,0.155,24.083,0.277,0.432
-Pooled,XGBoost,Yogyakarta,2026-07-01,2026-08-01,24.627,24.83,0.203,0.203,23.958,0.669,0.872
+Pooled,XGBoost,Jawa Barat,2026-04-01,2026-05-01,24.468,23.898,-0.57,0.57,24.052,0.416,-0.154
+Pooled,XGBoost,Jawa Barat,2026-05-01,2026-06-01,24.299,23.769,-0.53,0.53,23.742,0.557,0.027
+Pooled,XGBoost,Jawa Barat,2026-06-01,2026-07-01,23.955,23.597,-0.358,0.358,23.454,0.501,0.143
+Pooled,XGBoost,Jawa Barat,2026-07-01,2026-08-01,24.7,23.955,-0.745,0.745,23.67,1.03,0.285
+Pooled,XGBoost,Jawa Tengah,2025-08-01,2025-09-01,25.089,25.265,0.176,0.176,25.173,-0.084,0.092
+Pooled,XGBoost,Jawa Tengah,2025-09-01,2025-10-01,25.423,25.259,-0.163,0.163,25.433,-0.01,-0.174
+Pooled,XGBoost,Jawa Tengah,2025-10-01,2025-11-01,24.688,24.907,0.219,0.219,24.988,-0.301,-0.082
+Pooled,XGBoost,Jawa Tengah,2025-11-01,2025-12-01,24.852,24.629,-0.223,0.223,24.499,0.353,0.13
+Pooled,XGBoost,Jawa Tengah,2025-12-01,2026-01-01,24.284,24.319,0.035,0.035,24.324,-0.041,-0.006
+Pooled,XGBoost,Jawa Tengah,2026-01-01,2026-02-01,24.352,24.571,0.219,0.219,24.362,-0.01,0.209
+Pooled,XGBoost,Jawa Tengah,2026-02-01,2026-03-01,24.692,24.779,0.087,0.087,24.607,0.085,0.172
+Pooled,XGBoost,Jawa Tengah,2026-03-01,2026-04-01,25.262,25.037,-0.225,0.225,24.823,0.439,0.214
+Pooled,XGBoost,Jawa Tengah,2026-04-01,2026-05-01,25.369,24.906,-0.462,0.462,24.92,0.449,-0.014
+Pooled,XGBoost,Jawa Tengah,2026-05-01,2026-06-01,25.303,24.778,-0.525,0.525,24.646,0.657,0.132
+Pooled,XGBoost,Jawa Tengah,2026-06-01,2026-07-01,24.721,24.589,-0.132,0.132,24.363,0.358,0.226
+Pooled,XGBoost,Jawa Tengah,2026-07-01,2026-08-01,25.388,24.506,-0.882,0.882,24.55,0.838,-0.044
+Pooled,XGBoost,Jawa Timur,2025-08-01,2025-09-01,25.332,25.183,-0.149,0.149,24.992,0.34,0.191
+Pooled,XGBoost,Jawa Timur,2025-09-01,2025-10-01,25.769,25.461,-0.309,0.309,25.601,0.169,-0.14
+Pooled,XGBoost,Jawa Timur,2025-10-01,2025-11-01,24.953,24.88,-0.074,0.074,25.387,-0.434,-0.508
+Pooled,XGBoost,Jawa Timur,2025-11-01,2025-12-01,25.175,24.475,-0.699,0.699,24.773,0.401,-0.298
+Pooled,XGBoost,Jawa Timur,2025-12-01,2026-01-01,24.489,24.461,-0.028,0.028,24.533,-0.044,-0.071
+Pooled,XGBoost,Jawa Timur,2026-01-01,2026-02-01,24.493,24.598,0.106,0.106,24.521,-0.029,0.077
+Pooled,XGBoost,Jawa Timur,2026-02-01,2026-03-01,24.811,24.771,-0.04,0.04,24.746,0.064,0.024
+Pooled,XGBoost,Jawa Timur,2026-03-01,2026-04-01,25.286,24.885,-0.402,0.402,24.912,0.374,-0.028
+Pooled,XGBoost,Jawa Timur,2026-04-01,2026-05-01,25.26,25.02,-0.239,0.239,24.918,0.342,0.103
+Pooled,XGBoost,Jawa Timur,2026-05-01,2026-06-01,24.866,24.745,-0.121,0.121,24.533,0.333,0.211
+Pooled,XGBoost,Jawa Timur,2026-06-01,2026-07-01,24.208,24.446,0.238,0.238,24.124,0.085,0.323
+Pooled,XGBoost,Jawa Timur,2026-07-01,2026-08-01,24.806,24.277,-0.529,0.529,24.252,0.554,0.025
+Pooled,XGBoost,Yogyakarta,2025-08-01,2025-09-01,25.25,25.146,-0.104,0.104,24.471,0.778,0.674
+Pooled,XGBoost,Yogyakarta,2025-09-01,2025-10-01,25.401,25.655,0.254,0.254,25.065,0.337,0.59
+Pooled,XGBoost,Yogyakarta,2025-10-01,2025-11-01,24.865,25.165,0.3,0.3,25.071,-0.207,0.094
+Pooled,XGBoost,Yogyakarta,2025-11-01,2025-12-01,25.323,24.73,-0.593,0.593,24.75,0.574,-0.02
+Pooled,XGBoost,Yogyakarta,2025-12-01,2026-01-01,24.927,24.501,-0.426,0.426,24.719,0.208,-0.218
+Pooled,XGBoost,Yogyakarta,2026-01-01,2026-02-01,24.908,24.865,-0.043,0.043,24.808,0.1,0.057
+Pooled,XGBoost,Yogyakarta,2026-02-01,2026-03-01,25.133,24.819,-0.314,0.314,24.988,0.144,-0.169
+Pooled,XGBoost,Yogyakarta,2026-03-01,2026-04-01,25.703,25.16,-0.542,0.542,25.203,0.499,-0.043
+Pooled,XGBoost,Yogyakarta,2026-04-01,2026-05-01,25.682,25.191,-0.491,0.491,25.2,0.482,-0.009
+Pooled,XGBoost,Yogyakarta,2026-05-01,2026-06-01,25.448,25.202,-0.246,0.246,24.744,0.704,0.458
+Pooled,XGBoost,Yogyakarta,2026-06-01,2026-07-01,24.36,24.544,0.184,0.184,24.083,0.277,0.461
+Pooled,XGBoost,Yogyakarta,2026-07-01,2026-08-01,24.627,24.813,0.186,0.186,23.958,0.669,0.855
