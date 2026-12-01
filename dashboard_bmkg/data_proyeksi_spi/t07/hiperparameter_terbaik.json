@@ -1,0 +1,65 @@
+{
+  "sha256_rancangan": "a0fe7a368e72b7a03f88538e6cd1055e485448d2cd09a1138cb9955c969b7036",
+  "seed": 42,
+  "kriteria": "skor_rel_cv terendah (rata-rata 4 fold)",
+  "terbaik": {
+    "GLM": {
+      "cfg": 7,
+      "params": {
+        "alpha": 1e-06,
+        "interaksi_statis_musim": true,
+        "power": 1.8
+      },
+      "skor_rel_cv": 1.057635778135597,
+      "sd_fold": 0.028872687659080663,
+      "n_iter_median": null
+    },
+    "RF": {
+      "cfg": 14,
+      "params": {
+        "n_estimators": 200,
+        "min_samples_split": 100,
+        "min_samples_leaf": 300,
+        "max_samples": 0.2,
+        "max_features": 0.75,
+        "max_depth": 16,
+        "bobot_ekor": true
+      },
+      "skor_rel_cv": 0.994107157997882,
+      "sd_fold": 0.023244788209158734,
+      "n_iter_median": null
+    },
+    "XGB": {
+      "cfg": 10,
+      "params": {
+        "bobot_ekor": true,
+        "colsample_bytree": 0.6854091260991332,
+        "learning_rate": 0.07416218762063824,
+        "max_depth": 6,
+        "min_child_weight": 93.15049998499158,
+        "reg_alpha": 0.35500125258511606,
+        "reg_lambda": 45.88156549160973,
+        "subsample": 0.7361074625809747,
+        "tweedie_variance_power": 1.2,
+        "varian": "sqrt_mse"
+      },
+      "skor_rel_cv": 1.0132527174974952,
+      "sd_fold": 0.14534720609887908,
+      "n_iter_median": 38
+    },
+    "NN": {
+      "cfg": 11,
+      "params": {
+        "arsitektur": "64-64",
+        "batch": 1024,
+        "dropout": 0.0,
+        "lr": 0.00032927591344236165,
+        "weight_decay": 0.0004467752817973908
+      },
+      "skor_rel_cv": 1.0095036488817852,
+      "sd_fold": 0.08300914854727615,
+      "n_iter_median": 9
+    }
+  },
+  "sha256_isi": "65b5721607b03cb7a1c42fea85b477c9f7705a47f11f0da1ec360ece2c4a0a5a"
+}

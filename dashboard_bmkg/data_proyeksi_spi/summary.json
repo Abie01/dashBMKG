@@ -1,0 +1,44 @@
+{
+  "n_sel": 396,
+  "model": "RF (penuh)",
+  "alasan_model": [
+    "Lolos syarat gugur: ['RF (penuh)', 'XGB (penuh)']. Skor gabungan terbaik: RF (penuh) (1.052).",
+    "Model yang selisihnya dengan RF (penuh) tidak nyata (bootstrap per tahun): ['XGB (penuh)'].",
+    "Karena tak terbedakan, dipilih yang paling stabil (SD antar seed + SD antar fold {'RF (penuh)': 0.0257452349507808, 'XGB (penuh)': 0.17374473517305208}), lalu paling sederhana: RF (penuh).",
+    "Dibanding klimatologi R1, skor RF (penuh) = 1.012 (CI95 0.967 sampai 1.080); BELUM nyata lebih baik dari klimatologi.",
+    "RF (penuh): MAE 107.9 (R1 99.5), RMSE kuantil 50.7 (R1 56.7), rasio_sd 0.85, r_anomali -0.09.",
+    "XGB (penuh): MAE 106.8 (R1 99.5), RMSE kuantil 51.6 (R1 56.7), rasio_sd 0.78, r_anomali -0.03."
+  ],
+  "rf_nyata_lebih_baik": false,
+  "spi_valid": false,
+  "spi_valid_ensemble": false,
+  "referensi_spi": [
+    1981,
+    2014
+  ],
+  "perubahan_hujan_RF_%": {
+    "2026-2050": -1.1525834175632022,
+    "2051-2075": -0.5423555932878465,
+    "2076-2100": -1.549864807853818
+  },
+  "perubahan_hujan_GCM_%": {
+    "2026-2050": -12.883744682816012,
+    "2051-2075": -3.2718582192814316,
+    "2076-2100": -12.076844564665423
+  },
+  "d_kering_RF_pp": {
+    "SPI-1": 7.419365220835811,
+    "SPI-3": 9.007303426421068,
+    "SPI-6": 9.989998019409779,
+    "SPI-9": 11.19997959391899,
+    "SPI-12": 11.564457708397107
+  },
+  "d_kering_GCM_pp": {
+    "SPI-1": 11.781862745098039,
+    "SPI-3": 13.458333333333336,
+    "SPI-6": 18.002450980392155,
+    "SPI-9": 20.45707070707071,
+    "SPI-12": 21.535353535353533
+  },
+  "dibuat_utc": "2026-12-01T03:06:53+00:00"
+}
