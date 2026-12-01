@@ -5,7 +5,7 @@ Cangkang : file ini hanya mengurus tema, header, pilihan halaman, dan memanggil 
 Halaman  : 0 = Beranda: ringkasan keempat proyek (halaman/beranda/)
            1 = Hotspot Kalimantan (halaman/p1_hotspot_kalimantan/)   data: data_hotspot/
            2 = Forecast Suhu Jawa (halaman/p2_suhu_jawa/)            data: data_dashboard/
-           3 = Proyeksi bulan kering Banten (halaman/p3_spi_banten/) data: data_dashboard/
+           3 = Proyeksi bulan kering Banten (halaman/p3_spi_banten/) data: data_proyeksi_spi/
            4 = kosong (menunggu isi)
 Tampilan : seluruh CSS/tema ada di tema.py (satu sumber untuk semua halaman).
 
@@ -14,7 +14,6 @@ Kontrak halaman: tiap halaman adalah skrip Streamlit biasa yang dijalankan lewat
   DATA_DIR = "<folder>"   -> folder data milik halaman itu
 Menambah halaman 4: isi "file" dan "data" pada PAGES["4"] di bawah, lalu buat skripnya (lihat halaman/README.md).
 """
-import json
 import os
 import runpy
 
@@ -26,17 +25,9 @@ from tema import CSS, header_html  # noqa: E402  (setelah set_page_config)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HAL = os.path.join(HERE, "halaman")
-DATA_DASHBOARD = os.environ.get("DASHBOARD_DATA", os.path.join(HERE, "data_dashboard"))   # halaman 2 dan 3
+DATA_DASHBOARD = os.environ.get("DASHBOARD_DATA", os.path.join(HERE, "data_dashboard"))   # halaman 2
 DATA_HOTSPOT = os.environ.get("HOTSPOT_DATA", os.path.join(HERE, "data_hotspot"))         # halaman 1
-
-
-def _sub_spi():
-    try:
-        with open(os.path.join(DATA_DASHBOARD, "dashboard_meta.json"), encoding="utf-8") as f:
-            m = json.load(f)
-        return f'{m.get("gcm")} · {m.get("skenario")} · acuan {m.get("target")} · bulan kering = SPI ≤ −1 · vs 1981–2010'
-    except Exception:
-        return "Proyeksi frekuensi bulan kering (SPI ≤ −1) terhadap 1981–2010"
+DATA_SPI = os.environ.get("SPI_DATA", os.path.join(HERE, "data_proyeksi_spi"))             # halaman 3
 
 
 # ------------------------------------------------------------------ identitas tiap halaman (satu halaman = satu orang)
@@ -58,8 +49,9 @@ PAGES = {
           "file": os.path.join(HAL, "p2_suhu_jawa", "app_suhu_jawa.py"), "data": DATA_DASHBOARD,
           "keep": ["prov", "algo", "src", "rng", "map_metric"]},
     "3": {"judul": "Proyeksi bulan kering Banten", "title": "Downscaling GCM Hujan untuk Proyeksi Kekeringan (SPI) di Banten",
-          "sub": _sub_spi(), "nama": "Gemala Aleida Fitri", "unit": "Statistika dan Sains Data · IPB",
-          "file": os.path.join(HAL, "p3_spi_banten", "app_dashboard_spi.py"), "data": DATA_DASHBOARD, "keep": []},
+          "sub": "CMCC-ESM2 · SSP370 · downscaling ke CHIRPS 0,05° · bulan kering = SPI ≤ −1 · acuan 1981–2014",
+          "nama": "Gemala Aleida Fitri", "unit": "Statistika dan Sains Data · IPB",
+          "file": os.path.join(HAL, "p3_spi_banten", "proyeksi_spi_banten.py"), "data": DATA_SPI, "keep": []},
     "4": {
         "judul": "Climate Downscaling",
         "title": "Climate Downscaling DCPP-B CMIP6 Indonesia",
