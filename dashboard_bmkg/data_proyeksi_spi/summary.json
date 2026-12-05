@@ -11,7 +11,6 @@
   ],
   "rf_nyata_lebih_baik": false,
   "spi_valid": false,
-  "spi_valid_ensemble": false,
   "referensi_spi": [
     1981,
     2014
@@ -40,5 +39,5 @@
     "SPI-9": 20.45707070707071,
     "SPI-12": 21.535353535353533
   },
-  "dibuat_utc": "2026-12-01T03:06:53+00:00"
+  "dibuat_utc": "2026-12-05T14:40:31+00:00"
 }
