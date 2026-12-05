@@ -3,7 +3,7 @@
 Dijalankan oleh app.py (cangkang) lewat runpy dengan EMBED=True dan DATA_DIR=data_dashboard/.
 Header, tema/CSS dasar, dan pilihan halaman ada di app.py dan tema.py; file ini hanya berisi filter, KPI, dan kartu halaman.
 Data: folder results/ (data.npz, summary.json, batas.geojson, t08/, t12/). Dicari di DATA_DIR/results, DATA_DIR, lalu results/ di root app.
-Metode: downscaling statistik (GLM, RF, XGBoost, NN, ensemble) CMCC-ESM2 SSP370 -> CHIRPS 0,05 derajat. Kontrak data: lihat Tahap 14.
+Metode: downscaling statistik (RF terpilih dari GLM, RF, XGBoost, NN) CMCC-ESM2 SSP370 -> CHIRPS 0,05 derajat. Kontrak data: lihat Tahap 14.
 """
 import html
 import json
@@ -155,9 +155,9 @@ if not (R / "data.npz").exists() or not (R / "summary.json").exists():
     st.stop()
 
 D, SUM, GJ, TAB_CHG, EV = muat(str(R))
-OPSI = {m: s for m, s in (("Ensemble", "ensemble"), ("RF", "rf")) if f"pr_{s}" in D}      # model downscaling yang tersedia
+OPSI = {m: s for m, s in (("RF", "rf"),) if f"pr_{s}" in D}      # model downscaling yang tersedia
 if not OPSI:
-    st.error("data.npz tidak memuat deret hasil downscaling (pr_ensemble atau pr_rf). Jalankan ulang Tahap 14.")
+    st.error("data.npz tidak memuat deret hasil downscaling (pr_rf). Jalankan ulang Tahap 14.")
     st.stop()
 KAB, LAT, LON, N = D["kabkota"].astype(str), D["lat"], D["lon"], len(D["lat"])
 YR_C = 1981 + np.arange(D["pr_chirps"].shape[0]) // 12
@@ -279,9 +279,9 @@ def reset_all():
 
 
 MODEL, K, WIL, WIN = SS["s3_model"], SS["s3_k"], SS["s3_wil"], SS["s3_win"]
-SER = OPSI[MODEL]                                                          # nama deret di data.npz: "ensemble" atau "rf"
+SER = OPSI[MODEL]                                                          # nama deret di data.npz: "rf"
 YR_M = 1981 + np.arange(D[f"pr_{SER}"].shape[0]) // 12
-SPI_VALID = bool(SUM.get("spi_valid_ensemble" if SER == "ensemble" else "spi_valid", False))
+SPI_VALID = bool(SUM.get("spi_valid", False))
 CELLS = np.arange(N) if WIL == "Seluruh Banten" else np.where(KAB == WIL)[0]
 NAMA_WIL = "Banten" if WIL == "Seluruh Banten" else WIL
 W = WIN.replace("-", "–")
@@ -298,7 +298,7 @@ S_CELL = spi_rata(SER, K, A_W, B_W)                                        # SPI
 s1 = float(np.nanmean(S_CELL[CELLS]))
 teruskan = (abs(d_m) >= 0.8 * abs(d_g) and d_m * d_g > 0) if abs(d_g) >= 1 else None     # sinyal GCM sampai ke hasil downscaling
 
-NAMA_EV = {"ensemble": "Ensemble rata-rata", "rf": "RF (penuh)"}[SER]
+NAMA_EV = "RF (penuh)"
 ks_m = ks_g = ks_1 = None
 if EV is not None and {NAMA_EV, "R0 GCM mentah", "R1 klimatologi"} <= set(EV.index):
     ks_m, ks_g, ks_1 = (float(EV.loc[n, "KS_D"]) for n in (NAMA_EV, "R0 GCM mentah", "R1 klimatologi"))
@@ -323,7 +323,7 @@ with st.container(key="filt"):
         st.markdown(
             f"**Ringkasan pilihan saat ini**\n\n{BANNER}\n\n"
             "**Catatan metode dan batasan**\n"
-            "- **Metode.** Downscaling statistik tanpa perfect prognosis (GLM, RF, XGBoost, NN, dan ensemble rata-ratanya): "
+            "- **Metode.** Downscaling statistik tanpa perfect prognosis: model terpilih Random Forest (hasil seleksi dari GLM, RF, XGBoost, NN): "
             "CMCC-ESM2 SSP370 → CHIRPS 0,05°. Tidak ada pelatihan model saat dashboard berjalan.\n"
             "- **SPI.** Standardized Precipitation Index skala 1–12 bulan; acuan 1981–2014 (nilai rata-rata ≈ 0). "
             "Bulan kering = SPI ≤ −1; bila iklim tidak berubah porsinya ±15,9%.\n"
@@ -563,8 +563,7 @@ with c5.container(key="card_val"):
             raise ValueError("results/t08/metrik_ensemble.csv belum diekspor")
         ins(f'Model ({MODEL}) harus di kiri garis <b>klimatologi</b> (putus-putus) · ★ = model terpilih')
         urut = [("R0 GCM mentah", "GCM mentah", COL["gcm"]), ("R1 klimatologi", "Klimatologi", COL["chirps"]), ("GLM (penuh)", "GLM", COL["abu"]),
-                ("NN (penuh)", "NN", COL["abu"]), ("RF (penuh)", "RF", COL["abu"]), ("XGB (penuh)", "XGB", COL["abu"]),
-                ("Ensemble rata-rata", "Ensemble", COL["abu"])]
+                ("NN (penuh)", "NN", COL["abu"]), ("RF (penuh)", "RF", COL["abu"]), ("XGB (penuh)", "XGB", COL["abu"])]
         urut = [(k, n + (" ★" if k == NAMA_EV else ""), COL["model"] if k == NAMA_EV else c) for k, n, c in urut if k in EV.index]
         nama = [u[1] for u in urut]; warna = [u[2] for u in urut]
         fig = make_subplots(rows=1, cols=2, shared_yaxes=True, horizontal_spacing=0.06, subplot_titles=("Beda sebaran (KS D)", "Galat kuantil (mm/bln)"))
