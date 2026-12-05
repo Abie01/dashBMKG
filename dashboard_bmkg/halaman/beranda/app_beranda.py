@@ -26,9 +26,9 @@ PROYEK = [
     {"k": "3", "warna": "#0f8b8d", "wilayah": "Banten", "judul": "Proyeksi bulan kering (SPI)",
      "nama": "Gemala Aleida Fitri", "mentor": "Agus Sabana Hadi, S.Si., M.Si",
      "tanya": "Seberapa sering bulan kering (SPI ≤ −1) terjadi pada 2026–2050?",
-     "kpi": [("26,3%", "bulan kering SPI-3"), ("16,2%", "acuan CHIRPS"), ("1 GCM", "SSP370 · 1 anggota")],
-     "temuan": "Frekuensi bulan kering proyeksi lebih tinggi dari acuan pengamatan; satu GCM dan satu skenario, jadi dibaca sebagai proyeksi bersyarat, bukan prediksi.",
-     "tag": ["CMCC-ESM2 · SSP370", "XGBoost", "SPI-3/6/12", "CHIRPS"]},
+     "kpi": [("26,4%", "bulan kering SPI-3"), ("15,9%", "acuan CHIRPS"), ("1 GCM", "SSP370 · 1 anggota")],
+     "temuan": "Frekuensi bulan kering proyeksi (26,4%) lebih tinggi dari acuan pengamatan (15,9%); satu GCM dan satu skenario, jadi dibaca sebagai proyeksi bersyarat, bukan prediksi. RF belum nyata mengalahkan klimatologi dan SPI-nya belum lolos uji distribusi.",
+     "tag": ["CMCC-ESM2 · SSP370", "Random Forest", "SPI-1/3/6/9/12", "CHIRPS"]},
    
 {
     "k": "4",
