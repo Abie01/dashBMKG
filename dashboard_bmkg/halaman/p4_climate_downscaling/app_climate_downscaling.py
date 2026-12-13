@@ -20,6 +20,28 @@ if not globals().get("EMBED"):   # halaman ini tidak berdiri sendiri: tema, head
 
 from tema import BLUE, GRID, INK, INK2, NAVY, ORANGE, TEAL, ZERO, fullscreen_btn  # noqa: E402
 
+from tema import _h  # noqa: E402
+
+# ------------------------------------------------------------------ CSS khusus halaman ini
+st.markdown("<style>" + """
+.st-key-p4 .kpis {grid-template-columns:repeat(6,1fr);}
+.st-key-p4 .st-key-filt [data-testid="stColumn"]:nth-child(n+4) {padding-top:16px;}
+.st-key-p4 .st-key-filt [data-testid="stDownloadButton"] button {height:30px !important; min-height:30px !important; padding:0 10px !important;
+  background:transparent !important; border:1px solid rgba(255,255,255,.55) !important; border-radius:6px !important;}
+.st-key-p4 .st-key-filt [data-testid="stDownloadButton"] button:hover {background:rgba(255,255,255,.12) !important;}
+.st-key-p4 .st-key-filt [data-testid="stDownloadButton"] button p {font-size:12px !important; color:#fff !important;}
+.st-key-p4 .st-key-mapHead [data-baseweb="select"] > div {height:28px !important; min-height:28px !important;}
+.st-key-p4 .st-key-evCard table.ev td, .st-key-p4 .st-key-evCard table.ev th {padding-left:5px; padding-right:5px;}
+.st-key-p4 .st-key-mapCard {height:calc(var(--A)*.62) !important;}
+.st-key-p4 .st-key-anCard {height:calc(var(--A)*.38) !important;}
+@media (max-height:830px) {.st-key-p4 .evnote {display:none;}}
+.st-key-p4 .evnote {font-size:10.5px; color:#5b6b7f; padding:4px 10px 0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+@media (max-width:1200px) {.st-key-p4 .kpis {grid-template-columns:repeat(3,1fr);}}
+@media (max-width:900px) {.st-key-p4 .kpis {grid-template-columns:repeat(2,1fr);}}
+""" + _h("c_prof", "calc(var(--Tt) - 52px)") + _h("c_dist", "calc(var(--Tb) - 32px)")
+    + _h("c_map", "calc(var(--A)*.62 - 30px - 58px - 4px)") + _h("c_diff", "calc(var(--A)*.38 - 32px)") + "</style>",
+    unsafe_allow_html=True)
+
 # ------------------------------------------------------------------ konstanta
 BASE_DIR = Path(globals()["DATA_DIR"]).resolve()
 FORECAST_DIR = BASE_DIR / "data" / "processed" / "forecast_s2020"
@@ -427,7 +449,7 @@ def geometry_to_xy_lines(geom):
 
 # ------------------------------------------------------------------ state
 SS = st.session_state
-DEFAULTS = {"var": "TAS", "lead": 1, "member": "Ensemble Mean (r1–r5)"}
+DEFAULTS = {"p4_var": "TAS", "p4_lead": 1, "p4_member": "Ensemble Mean (r1–r5)", "p4_map_metric": "corr"}
 for k, v in DEFAULTS.items():
     SS.setdefault(k, v)
 
@@ -439,14 +461,14 @@ def reset_all():
 
 # ------------------------------------------------------------------ filter
 filt = st.container(key="filt")
-c1, c2, c3, c4, c5, c6, c7 = filt.columns([1.3, .8, 1.4, 1.0, .5, .62, .68])
+c1, c2, c3, c4, c5, c6, c7 = filt.columns([1.3, .7, 1.3, .75, .5, .62, .68])
 variable = c1.selectbox("Variabel Iklim", [
-                        "TAS", "PR"], key="var", format_func=lambda x: FILES[x]["label"])
-lead_year = c2.selectbox("Lead Year", list(range(1, 11)), key="lead")
+                        "TAS", "PR"], key="p4_var", format_func=lambda x: FILES[x]["label"])
+lead_year = c2.selectbox("Lead Year", list(range(1, 11)), key="p4_lead")
 member_label = c3.selectbox("Ensemble Member", list(
-    MEMBER_OPTIONS.keys()), key="member")
+    MEMBER_OPTIONS.keys()), key="p4_member")
 export_ph = c4.empty()
-c5.button("Reset", on_click=reset_all, use_container_width=True)
+c5.button("Reset", on_click=reset_all, use_container_width=True, key="p4_reset")
 with c6.popover("ⓘ Catatan", use_container_width=True):
     st.markdown(
         f"""**Catatan metode dan batasan**
@@ -473,14 +495,14 @@ try:
     SEL = get_selected_arrays(DS, variable, lead_year, member_value)
     PROF = compute_lead_year_profile(variable, member_value)
 except Exception as exc:
-    export_ph.button("Unduh CSV Grid", disabled=True, use_container_width=True)
+    export_ph.button("Unduh CSV", disabled=True, use_container_width=True, key="p4_dl_off")
     st.error(f"Data forecast {variable} gagal dimuat: {exc}")
     st.caption("Periksa path NetCDF, nama variabel, dan GeoJSON.")
     st.stop()
 
-export_ph.download_button("Unduh CSV Grid", data=build_csv(variable, lead_year, member_value),
+export_ph.download_button("Unduh CSV", data=build_csv(variable, lead_year, member_value),
                           file_name=f"{variable.lower()}_dcppB_s2020_ly{lead_year}_{member_value}.csv",
-                          mime="text/csv", use_container_width=True)
+                          mime="text/csv", use_container_width=True, key="p4_dl")
 
 raw_v = SEL["raw"][SEL["pair_mask"]]
 cor_v = SEL["corrected"][SEL["pair_mask"]]
@@ -507,8 +529,8 @@ def layout(fig, h, **kw):
 
 
 def unit(fig, txt):
-    fig.add_annotation(xref="paper", yref="paper", x=0, y=1, xanchor="right", yanchor="bottom", text=txt,
-                       showarrow=False, xshift=-4, yshift=2, font=dict(size=11, color=INK2))
+    fig.add_annotation(xref="paper", yref="paper", x=0, y=1, xanchor="left", yanchor="bottom", text=txt,
+                       showarrow=False, xshift=-40, yshift=2, font=dict(size=11, color=INK2))
 
 
 def axes(fig, x=None, y=None):
@@ -523,7 +545,9 @@ def axes(fig, x=None, y=None):
 
 def plot(fig, key=None, interactive=False, **kw):
     # Kontrol interaktif hanya untuk peta; grafik lain tetap ringkas.
-    c = dict(displaylogo=False, displayModeBar=interactive, scrollZoom=interactive)
+    c = dict(displaylogo=False, scrollZoom=interactive)
+    if not interactive:
+        c["displayModeBar"] = False   # peta: toolbar muncul saat kursor di atas peta
     if interactive:
         # Zoom in, zoom out, dan reset sudah bawaan Plotly 2D. Cukup buang tombol
         # yang tidak dipakai, jangan ditambah lagi lewat modeBarButtonsToAdd (jadi dobel).
@@ -552,7 +576,8 @@ def fig_profile():
     vals = pd.concat([PROF["raw"], PROF["cor"]]).dropna()
     rg = max(vals.max() - vals.min(), .3)
     layout(fig, H_TS, hovermode="x unified")
-    axes(fig, x=dict(dtick=1, range=[.7, 10.3], title=dict(text="Lead Year", font=dict(size=10), standoff=2)),
+    fig.update_layout(legend=dict(x=.07))   # beri ruang untuk label satuan di kiri atas
+    axes(fig, x=dict(dtick=1, range=[.7, 10.3], tickprefix="LY "),
          y=dict(range=[vals.min() - .1 * rg, vals.max() + .18 * rg]))
     unit(fig, U)
     return fig
@@ -563,13 +588,11 @@ def fig_dist():
     rv, cv = SEL["raw"][ok], SEL["corrected"][ok]
     fig = go.Figure()
     fig.add_histogram(x=rv, name="Raw", nbinsx=35, histnorm="probability", bingroup="d", opacity=.65, marker=dict(color="#8fa6bf"),
-                      hovertemplate="Raw: %{x:.2f}<br>Proporsi: %{y:.3f}<extra></extra>")
+                      hovertemplate="Raw: %{x:.2f}<br>Proporsi: %{y:.1%}<extra></extra>")
     fig.add_histogram(x=cv, name="Corrected", nbinsx=35, histnorm="probability", bingroup="d", opacity=.65, marker=dict(color=TEAL),
-                      hovertemplate="Corrected: %{x:.2f}<br>Proporsi: %{y:.3f}<extra></extra>")
+                      hovertemplate="Corrected: %{x:.2f}<br>Proporsi: %{y:.1%}<extra></extra>")
     layout(fig, H_FI, barmode="overlay", margin=dict(l=42, r=8, t=26, b=24))
-    axes(fig, x=dict(showspikes=False, title=dict(
-        text=U, font=dict(size=10), standoff=2)), y=dict(rangemode="tozero"))
-    unit(fig, "Proporsi")
+    axes(fig, x=dict(showspikes=False), y=dict(rangemode="tozero", tickformat=".0%"))
     return fig, int(rv.size)
 
 
@@ -580,7 +603,7 @@ def fig_diff_bars():
     active_marker(fig)
     layout(fig, H_AN, showlegend=False, bargap=.25,
            margin=dict(l=42, r=12, t=22, b=26))
-    axes(fig, x=dict(dtick=1, range=[.4, 10.6], showspikes=False, title=dict(text="Lead Year", font=dict(size=10), standoff=2)),
+    axes(fig, x=dict(dtick=1, range=[.4, 10.6], showspikes=False, tickprefix="LY "),
          y=dict(zeroline=True, zerolinecolor="#44566c", zerolinewidth=1.4))
     unit(fig, U)
     return fig
@@ -698,10 +721,10 @@ def eval_table():
         '<div class="evw"><table class="ev">'
         '<thead><tr>'
         f'<th>Model</th>'
-        f'<th>{tip("RMSE")} ({U})</th>'
-        f'<th>{tip("MAE")} ({U})</th>'
+        f'<th>{tip("RMSE")}</th>'
+        f'<th>{tip("MAE")}</th>'
         f'<th>{tip("Korelasi")}</th>'
-        f'<th>{tip("Bias")} ({U})</th>'
+        f'<th>{tip("Bias")}</th>'
         '</tr></thead><tbody>'
     )
 
@@ -723,7 +746,7 @@ def eval_table():
             model_label += f" · {grp}"
 
         if is_selected:
-            model_label += " ✓ forecast"
+            model_label += " ✓"
 
         h += f'<tr class="{class_attr}"><td>{model_label}</td>'
 
@@ -769,29 +792,6 @@ def eval_table():
 
         h += "</tr>"
 
-    return h + "</tbody></table></div>"
-
-    def best(k):
-        v = [r[cols[k]] for r in rows if not np.isnan(r[cols[k]])]
-        if not v:
-            return None
-        return max(v) if k == "Korelasi" else min(v, key=abs) if k == "Bias" else min(v)
-
-    bst = {k: best(k) for k in cols}
-    mx = max([r[2] for r in rows if not np.isnan(r[2])] or [1])
-    h = (f'<div class="evw"><table class="ev"><thead><tr><th>Model</th><th>{tip("RMSE")} ({U})</th><th>{tip("MAE")} ({U})</th>'
-         f'<th>{tip("Korelasi")}</th><th>{tip("Bias")} ({U})</th></tr></thead><tbody>')
-    for mname, grp, *vals in rows:
-        act = mname == cfg["model"]
-        h += f'<tr class="{"base" if grp == "Baseline" else ""} {"act" if act else ""}"><td>{mname}{" (baseline)" if grp == "Baseline" else f" · {grp}"}</td>'
-        for k, v in zip(cols, vals):
-            if np.isnan(v):
-                h += '<td>N/A</td>'
-                continue
-            star = bst[k] is not None and v == bst[k]
-            bar = f'<span class="bar" style="width:{v / mx * 40:.0f}px"></span>' if k == "RMSE" else ""
-            h += f'<td class="{"min" if star else ""}">{bar}{fmt(v, 3, k == "Bias")}{" ★" if star else ""}</td>'
-        h += "</tr>"
     return h + "</tbody></table></div>"
 
 
@@ -848,23 +848,18 @@ with st.container(key="main"):
             a, b = st.columns(2)
             with a.container(key="fiCard"):
                 fg, n_ok = fig_dist()
-                st.markdown(f'<div class="ct">Distribusi nilai grid<span>Raw vs Corrected · LY {lead_year} · {n_ok:,} grid</span></div>'.replace(
+                st.markdown(f'<div class="ct">Distribusi nilai grid ({U})<span>Raw vs Corrected · LY {lead_year} · {n_ok:,} grid</span></div>'.replace(
                     ",", "."), unsafe_allow_html=True)
                 plot(fg, key="c_dist")
             with b.container(key="evCard"):
                 st.markdown(
-                    f'<div class="ct">Evaluasi historis kandidat model {tip("ⓘ", "DCPP")}<span>{variable} · DCPP-A vs {cfg["obs"]}</span></div>', unsafe_allow_html=True)
+                    f'<div class="ct">Evaluasi historis kandidat model <span class="tp" style="background:none;margin:0;padding:0" title="★ terbaik dalam kelompok ML/DL · ✓ model yang dipakai untuk forecast · {GLOSS["DCPP"]} Angka ini evaluasi historis DCPP-A, bukan verifikasi forecast DCPP-B s2020.">ⓘ</span><span>{variable} · {U} · DCPP-A vs {cfg["obs"]}</span></div>', unsafe_allow_html=True)
                 st.markdown(eval_table(), unsafe_allow_html=True)
-st.markdown(
-    '<div class="note">'
-    '★ = terbaik dalam kelompok ML atau DL untuk metrik tersebut · '
-    '✓ forecast = model yang digunakan pada forecast variabel terpilih · '
-    'N/A = data tidak tersedia · evaluasi historis DCPP-A, '
-    'bukan verifikasi forecast DCPP-B s2020'
-    '</div>',
-    unsafe_allow_html=True,
-)
-# ---------------- kanan: peta dan selisih
+                _nt = ("★ terbaik dalam kelompok ML/DL · ✓ model yang dipakai untuk forecast · "
+                       "evaluasi historis DCPP-A, bukan verifikasi forecast DCPP-B s2020")
+                st.markdown(f'<div class="evnote" title="{_nt}">{_nt}</div>', unsafe_allow_html=True)
+
+    # ---------------- kanan: peta dan selisih
 with R.container(key="secR"):
     st.markdown('<div class="sec">Sebaran Spasial<span>peta dan perubahan akibat koreksi</span></div>',
                 unsafe_allow_html=True)
@@ -875,7 +870,7 @@ with R.container(key="secR"):
                 f'<div class="ct" style="padding-top:8px">Peta {cfg["short_label"].lower()} · LY {lead_year}</div>',
                 unsafe_allow_html=True)
             metric = t2.selectbox(
-                "Metrik peta", ["corr", "raw", "diff"], key="map_metric",
+                "Metrik peta", ["corr", "raw", "diff"], key="p4_map_metric",
                 label_visibility="collapsed",
                 format_func=lambda m: {"corr": "Corrected", "raw": "Raw",
                                        "diff": "Difference (Corrected − Raw)"}[m])

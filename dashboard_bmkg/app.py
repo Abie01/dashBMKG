@@ -63,7 +63,7 @@ PAGES = {
             "CLIMATE_DATA",
             os.path.join(HERE, "data_climate_downscaling")
         ),
-        "keep": [],},
+        "keep": ["p4_var", "p4_lead", "p4_member", "p4_map_metric"]},
 
 }
 
@@ -76,11 +76,15 @@ _cur = SS.get("page") or "0"
 if _cur not in PAGES:
     _cur = "0"
 _keep = SS.setdefault("_keep", {})
+# Saat baru masuk ke halaman, nilai disimpan ditulis ulang walau key masih ada di session_state: Streamlit versi baru
+# tidak lagi membuang key itu, tetapi widget yang dibuat ulang tampil dengan nilai bawaan bila nilainya tidak ditulis ulang.
+_baru_masuk = SS.get("_prev_page") != _cur
+SS["_prev_page"] = _cur
 for _k in PAGES[_cur]["keep"]:
-    if _k in SS:
-        _keep[_k] = SS[_k]
-    elif _k in _keep:
+    if _baru_masuk and _k in _keep:
         SS[_k] = _keep[_k]
+    elif _k in SS:
+        _keep[_k] = SS[_k]
 
 # ------------------------------------------------------------------ tema, header, pilihan halaman
 PAGE = _cur
